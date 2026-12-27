@@ -3,7 +3,7 @@ title: "Sony A6700 Updated Settings for Turntables with a Green Background"
 description: "Sony A6700 Updated Settings for Turntables with a Green Background A friend told me my footage looked green. And I was like: \"No way, it's pale. It's fine.\" Then I touched the Tint"
 permalink: "sony-a6700-updated-settings-for-turntables-with-a-green-background"
 order: 17
-publishedAt: "2025-12-27T21:46:35.000Z"
+publishedAt: "2025-12-27T17:46:35.000Z"
 readingTime: 4
 heroImage: "/medium-backup-blog/medium-assets/17/img-01.png"
 sourceUrl: "https://funable.medium.com/sony-a6700-updated-settings-for-turntables-with-a-green-background-657dcd66d160"

@@ -3,7 +3,7 @@ title: "Side Notes #1 What Yu-Gi-Oh Taught Me About Leadership"
 description: "Side Notes 1: What Yu Gi Oh Taught Me About Leadership A series of random thoughts and perceptions I had a recent realization: making people \"shine,\" as one of my clients put it, i"
 permalink: "side-notes-1-what-yu-gi-oh-taught-me-about-leadership"
 order: 27
-publishedAt: "2026-01-23T04:49:49.000Z"
+publishedAt: "2026-01-23T00:49:49.000Z"
 readingTime: 7
 heroImage: "/medium-backup-blog/medium-assets/27/img-01.png"
 sourceUrl: "https://funable.medium.com/side-notes-1-what-yu-gi-oh-taught-me-about-leadership-cd13634fbde7"

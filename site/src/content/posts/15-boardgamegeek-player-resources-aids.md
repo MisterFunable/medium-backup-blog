@@ -3,7 +3,7 @@ title: "BoardGameGeek Player Resources Aids"
 description: "BoardGameGeek Player Resources / Aids I used to think BoardGameGeek (BGG) was basically: forums, deals, and a place to track your collection. Which is true. But it's also a big vau"
 permalink: "boardgamegeek-player-resources-aids"
 order: 15
-publishedAt: "2025-12-21T22:43:52.000Z"
+publishedAt: "2025-12-21T18:43:52.000Z"
 readingTime: 3
 heroImage: "/medium-backup-blog/medium-assets/15/img-01.png"
 sourceUrl: "https://funable.medium.com/boardgamegeek-player-resources-aids-b0a37d238455"

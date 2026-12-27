@@ -3,7 +3,7 @@ title: "Part 1 — Designing a MascotLogo My Journey With AI Image Generation"
 description: "Part 1 Designing a Mascot/Logo: My Journey With AI Image Generation With the release of Nanobana Pro , I wanted to see how far I could push my little creative experiments. So far, "
 permalink: "part-1-designing-a-mascotlogo-my-journey-with-ai-image-generation"
 order: 13
-publishedAt: "2025-12-05T10:37:56.000Z"
+publishedAt: "2025-12-05T06:37:56.000Z"
 readingTime: 3
 heroImage: "/medium-backup-blog/medium-assets/13/img-01.png"
 sourceUrl: "https://funable.medium.com/part-1-designing-a-mascot-logo-my-journey-with-ai-image-generation-84c5e3921b05"

@@ -4,8 +4,8 @@
 
 I was writing about the design progression of the character I use to represent my stuff, but I found it more interesting to actually demonstrate my take on AI instead of just stating it. So hear me out!
 
-<!-- Image Source: https://miro.medium.com/1*9HrU_bIguhmGnSqLtt1p0Q.png | Local: images/12/img-01.png -->
-![For background and better quality, definitely Nano banana Pro it's worth it, other wise use the normal for faster responses.](images/12/img-01.png)
+<!-- Image Source: https://miro.medium.com/1*9HrU_bIguhmGnSqLtt1p0Q.png | Local: images/35/img-01.png -->
+![For background and better quality, definitely Nano banana Pro it's worth it, other wise use the normal for faster responses.](images/35/img-01.png)
 
 ## AI Image Generation is Gacha Game
 
@@ -25,16 +25,16 @@ So let's try Nano banana Pro.
 
 Let's do this with low effort and see how it goes. I attached the following images: the first image was part of my first tests with Nanobana Pro, and the other one is the Medium chibi profile image.
 
-<!-- Image Source: https://miro.medium.com/1*SMBjROF_cBcx6rE1azemfw.png | Local: images/12/img-02.png -->
-![](images/12/img-02.png)
+<!-- Image Source: https://miro.medium.com/1*SMBjROF_cBcx6rE1azemfw.png | Local: images/35/img-02.png -->
+![](images/35/img-02.png)
 
-<!-- Image Source: https://miro.medium.com/1*W0QMK7WN1LV-qU6qN7dIKQ.png | Local: images/12/img-03.png -->
-![That'll do!](images/12/img-03.png)
+<!-- Image Source: https://miro.medium.com/1*W0QMK7WN1LV-qU6qN7dIKQ.png | Local: images/35/img-03.png -->
+![That'll do!](images/35/img-03.png)
 
 > I want to make a banner for characters as if it were in a gacha game, so make a few iterations of the characters with fantasy clothes and advertisements to try.
 
-<!-- Image Source: https://miro.medium.com/1*r22p-n-FRjcLvopR6MD2Hw.jpeg | Local: images/12/img-04.jpg -->
-![](images/12/img-04.jpg)
+<!-- Image Source: https://miro.medium.com/1*r22p-n-FRjcLvopR6MD2Hw.jpeg | Local: images/35/img-04.jpg -->
+![](images/35/img-04.jpg)
 
 > Love it! But instead of SSR Mage Heroes, I would like to name it AI Character Generator. Also remove the small girl
 
@@ -44,62 +44,62 @@ Let's do this with low effort and see how it goes. I attached the following imag
 
 > Redo the banner, make it for a swimsuit special limited banner with different colors in the swimsuits adjusted to the class of each shown character
 
-<!-- Image Source: https://miro.medium.com/1*xWcUZLe7EH7d7-rpTV13Wg.jpeg | Local: images/12/img-05.jpg -->
-![Positive affirmation](images/12/img-05.jpg)
+<!-- Image Source: https://miro.medium.com/1*xWcUZLe7EH7d7-rpTV13Wg.jpeg | Local: images/35/img-05.jpg -->
+![Positive affirmation](images/35/img-05.jpg)
 
 Applied the missing changes, so all good there.
 
 > Give all of them a bikini armor
 
-<!-- Image Source: https://miro.medium.com/1*7UctUAkNeqgQkTbC2PXz6Q.png | Local: images/12/img-06.png -->
-![I saw the other day Bikini Warriors (anime), eh it was alright.](images/12/img-06.png)
+<!-- Image Source: https://miro.medium.com/1*7UctUAkNeqgQkTbC2PXz6Q.png | Local: images/35/img-06.png -->
+![I saw the other day Bikini Warriors (anime), eh it was alright.](images/35/img-06.png)
 
 > You didn't change the mage on the left, still holds her wand. Please also include different sizes and ages.
 
-<!-- Image Source: https://miro.medium.com/1*L6mg-D2yOvBWKh5pMVnoPQ.jpeg | Local: images/12/img-07.jpg -->
-![Uh almost!](images/12/img-07.jpg)
+<!-- Image Source: https://miro.medium.com/1*L6mg-D2yOvBWKh5pMVnoPQ.jpeg | Local: images/35/img-07.jpg -->
+![Uh almost!](images/35/img-07.jpg)
 
 > You didn't change the mage on the left, still holds her wand. Please also include different sizes and ages
 
-<!-- Image Source: https://miro.medium.com/1*dh3POKkSLQwOvtzf4c-Ppg.jpeg | Local: images/12/img-08.jpg -->
-![Now, this is a gacha](images/12/img-08.jpg)
+<!-- Image Source: https://miro.medium.com/1*dh3POKkSLQwOvtzf4c-Ppg.jpeg | Local: images/35/img-08.jpg -->
+![Now, this is a gacha](images/35/img-08.jpg)
 
 > Now make one with wedding dresses and different races
 
-<!-- Image Source: https://miro.medium.com/1*Bz01W68kbze0k6agH7amEw.jpeg | Local: images/12/img-09.jpg -->
-![I think this is a kinda different game](images/12/img-09.jpg)
+<!-- Image Source: https://miro.medium.com/1*Bz01W68kbze0k6agH7amEw.jpeg | Local: images/35/img-09.jpg -->
+![I think this is a kinda different game](images/35/img-09.jpg)
 
 Branched out from the last good result
 
 > Redraw those same characters but with a different race that keeps the resemblance to the original base character
 
-<!-- Image Source: https://miro.medium.com/1*iumXdqKajP77Sw4PZF5Z5w.jpeg | Local: images/12/img-10.jpg -->
-![Okay, not complaining but it should be better](images/12/img-10.jpg)
+<!-- Image Source: https://miro.medium.com/1*iumXdqKajP77Sw4PZF5Z5w.jpeg | Local: images/35/img-10.jpg -->
+![Okay, not complaining but it should be better](images/35/img-10.jpg)
 
 > Change the races to Dragonborn, Dwarf, Tiefling and make the banner about wedding dresses.
 
-<!-- Image Source: https://miro.medium.com/1*9J5KYkXPL7MigjJBQugadw.jpeg | Local: images/12/img-11.jpg -->
-![I'm no longer sure what I'm doing with my life or how to feel about this.](images/12/img-11.jpg)
+<!-- Image Source: https://miro.medium.com/1*9J5KYkXPL7MigjJBQugadw.jpeg | Local: images/35/img-11.jpg -->
+![I'm no longer sure what I'm doing with my life or how to feel about this.](images/35/img-11.jpg)
 
 > Now make me a screen where the character summoned is just a human peasant version of the girl, 1 star out of five, show me the disappointment and make sure to make it look like the source image but fantasy-like.
 
-<!-- Image Source: https://miro.medium.com/1*YinNK_H0zInZ13yNZuHTLw.jpeg | Local: images/12/img-12.jpg -->
-![Ugh no](images/12/img-12.jpg)
+<!-- Image Source: https://miro.medium.com/1*YinNK_H0zInZ13yNZuHTLw.jpeg | Local: images/35/img-12.jpg -->
+![Ugh no](images/35/img-12.jpg)
 
 Let's try again (rerun prompt)
 
-<!-- Image Source: https://miro.medium.com/1*mVvxVSmj1Z4ySa6HhW7E-Q.jpeg | Local: images/12/img-13.jpg -->
-![That's more like it.](images/12/img-13.jpg)
+<!-- Image Source: https://miro.medium.com/1*mVvxVSmj1Z4ySa6HhW7E-Q.jpeg | Local: images/35/img-13.jpg -->
+![That's more like it.](images/35/img-13.jpg)
 
 Not the same screen size, but works great!
 
 And some generic extras:
 
-<!-- Image Source: https://miro.medium.com/1*tf859s0bUuYMFx2zfo-gyg.jpeg | Local: images/12/img-14.jpg -->
-![](images/12/img-14.jpg)
+<!-- Image Source: https://miro.medium.com/1*tf859s0bUuYMFx2zfo-gyg.jpeg | Local: images/35/img-14.jpg -->
+![](images/35/img-14.jpg)
 
-<!-- Image Source: https://miro.medium.com/1*b1g9wN1NaMTMS-ds9HfjGg.jpeg | Local: images/12/img-15.jpg -->
-![](images/12/img-15.jpg)
+<!-- Image Source: https://miro.medium.com/1*b1g9wN1NaMTMS-ds9HfjGg.jpeg | Local: images/35/img-15.jpg -->
+![](images/35/img-15.jpg)
 
 ---
 

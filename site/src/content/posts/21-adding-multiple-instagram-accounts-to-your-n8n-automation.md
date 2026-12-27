@@ -3,7 +3,7 @@ title: "Adding Multiple Instagram Accounts to Your n8n Automation"
 description: "Adding Multiple Instagram Accounts to Your n8n Automation Thanks to my canon event, I had to go multi account. For better or worse, you can have multiple Instagram accounts associa"
 permalink: "adding-multiple-instagram-accounts-to-your-n8n-automation"
 order: 21
-publishedAt: "2026-01-01T19:02:31.000Z"
+publishedAt: "2026-01-01T15:02:31.000Z"
 readingTime: 3
 heroImage: "/medium-backup-blog/medium-assets/21/img-01.png"
 sourceUrl: "https://funable.medium.com/adding-multiple-instagram-accounts-to-your-n8n-automation-772fd26af4a1"

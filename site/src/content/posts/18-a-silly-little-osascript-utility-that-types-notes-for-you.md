@@ -3,7 +3,7 @@ title: "A Silly Little osascript Utility That Types Notes For You"
 description: "A Silly Little osascript Utility That Types Notes For You I went down a rabbit hole the other day: \"How do people make a tiny local bot that can interact with a single chat app win"
 permalink: "a-silly-little-osascript-utility-that-types-notes-for-you"
 order: 18
-publishedAt: "2025-12-29T18:11:37.000Z"
+publishedAt: "2025-12-29T14:11:37.000Z"
 readingTime: 4
 heroImage: "/medium-backup-blog/medium-assets/18/img-01.png"
 sourceUrl: "https://funable.medium.com/a-silly-little-osascript-utility-that-types-notes-for-you-dc5948a523d2"

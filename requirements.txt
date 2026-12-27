@@ -1,2 +1,2 @@
-medium-api>=0.6.1
-
+beautifulsoup4>=4.12
+markdownify>=0.14

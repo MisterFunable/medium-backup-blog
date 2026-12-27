@@ -3,7 +3,7 @@ title: "Marvel Champions Resources"
 description: "Marvel Champions Resources I already have my own page where I dump links and notes, but I wanted something simpler I can share with friends who are just getting into the game. So h"
 permalink: "marvel-champions-resources"
 order: 16
-publishedAt: "2025-12-21T22:57:54.000Z"
+publishedAt: "2025-12-21T18:57:54.000Z"
 readingTime: 2
 heroImage: "/medium-backup-blog/medium-assets/16/img-01.png"
 sourceUrl: "https://funable.medium.com/marvel-champions-resources-7f6cef0bffe7"

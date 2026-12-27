@@ -3,7 +3,7 @@ title: "Substack as a Medium Alternative"
 description: "Substack as a Medium Alternative Not big enough to worry about reach, but accessibility is one thing I want ](https://miro.medium.com/1 9t2HkgMtdtPR0AwhZbmeDQ.png) I had on my back"
 permalink: "substack-as-a-medium-alternative"
 order: 30
-publishedAt: "2026-02-16T23:11:01.000Z"
+publishedAt: "2026-02-16T19:11:01.000Z"
 readingTime: 2
 heroImage: "/medium-backup-blog/medium-assets/30/img-01.html"
 sourceUrl: "https://funable.medium.com/substack-as-a-medium-alternative-96480741598e"

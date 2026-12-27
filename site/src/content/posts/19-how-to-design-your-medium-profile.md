@@ -3,7 +3,7 @@ title: "How to Design Your Medium Profile"
 description: "How to Customize Your Medium Profile Back when I made my main account, Medium profiles were pretty barebones, so I never bothered customizing it. But with this one (where I can wri"
 permalink: "how-to-design-your-medium-profile"
 order: 19
-publishedAt: "2025-12-30T02:36:42.000Z"
+publishedAt: "2025-12-29T22:36:42.000Z"
 readingTime: 2
 heroImage: "/medium-backup-blog/medium-assets/19/img-01.png"
 sourceUrl: "https://funable.medium.com/how-to-design-your-medium-profile-47d93edd7e9d"

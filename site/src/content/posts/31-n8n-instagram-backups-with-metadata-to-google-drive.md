@@ -3,7 +3,7 @@ title: "N8N Instagram Backups with Metadata to Google Drive"
 description: "N8N Instagram Backups with Metadata to Google Drive Descriptions and tags matter. I've just published a new template! I've been doubling down on Instagram since my last channel rem"
 permalink: "n8n-instagram-backups-with-metadata-to-google-drive"
 order: 31
-publishedAt: "2026-02-18T00:51:01.000Z"
+publishedAt: "2026-02-17T20:51:01.000Z"
 readingTime: 2
 heroImage: "/medium-backup-blog/medium-assets/31/img-01.png"
 sourceUrl: "https://funable.medium.com/n8n-instagram-backups-with-metadata-to-google-drive-f0167bf0af28"

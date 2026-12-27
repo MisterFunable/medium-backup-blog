@@ -3,7 +3,7 @@ title: "Part 3— Designing a MascotLogo A Fresh Start"
 description: "Part 3— Designing a Mascot/Logo: A Fresh Start Part 2 will be delayed because I had to make this, and it's way faster to do it right away. In this post I go through the \"creative"
 permalink: "part-3-designing-a-mascotlogo-a-fresh-start"
 order: 24
-publishedAt: "2026-01-06T00:15:20.000Z"
+publishedAt: "2026-01-05T20:15:20.000Z"
 readingTime: 7
 heroImage: "/medium-backup-blog/medium-assets/24/img-01.png"
 sourceUrl: "https://funable.medium.com/part-3-designing-a-mascot-logo-a-fresh-start-45f17906c0d2"

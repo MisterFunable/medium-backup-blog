@@ -1,11 +1,13 @@
 """
-Export every Medium post written by the user "mister.funable" to Markdown files,
-with optional chronological prefixes and local image mirroring.
+Export Medium posts to Markdown files, with chronological prefixes and local
+image mirroring. Posts already in the output directory are left alone.
 
 Usage:
-  1. Install dependencies: pip install medium-api
-  2. Export RAPIDAPI_KEY env var: export RAPIDAPI_KEY="your-key"
-  3. Run: python fetch_medium_posts.py [--username ...] [--out-dir ...]
+  pip install -r requirements.txt
+  python fetch_medium_posts.py --download-images --prepend-order
+
+The default source is the public RSS feed: no key, but only the newest ten
+posts. For a full export use --source api (medium-api and a RAPIDAPI_KEY).
 """
 
 from __future__ import annotations
@@ -15,25 +17,16 @@ import mimetypes
 import os
 import re
 import sys
-from datetime import datetime
-from importlib import import_module
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Iterable, Set
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 
-
-def load_medium_class():
-    try:
-        return import_module("medium_api").Medium
-    except ImportError as exc:  # pragma: no cover
-        raise SystemExit(
-            "medium-api is required. Install it with `pip install medium-api`."
-        ) from exc
-
-
-Medium = load_medium_class()
 
 INVALID_FILENAME_CHARS = r'[\\/*?:"<>|]'
 SOURCE_LINE_PATTERN = re.compile(r"<!--\s*Source:\s*(.*?)\s*-->")
@@ -48,8 +41,14 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--username",
-        default="mister.funable",
+        default="funable",
         help="Medium username to export posts for (default: %(default)s).",
+    )
+    parser.add_argument(
+        "--source",
+        choices=("rss", "api"),
+        default="rss",
+        help="rss: newest ten posts, no key. api: every post, needs RAPIDAPI_KEY (default: %(default)s).",
     )
     parser.add_argument(
         "--out-dir",
@@ -71,6 +70,93 @@ def build_parser() -> argparse.ArgumentParser:
         help="Directory to store downloaded images (defaults to <out-dir>/images).",
     )
     return parser
+
+
+@dataclass
+class Post:
+    article_id: str
+    title: str
+    url: str
+    published_at: datetime
+    markdown: str
+    tags: list[str] = field(default_factory=list)
+
+
+def html_to_markdown(html: str) -> str:
+    from bs4 import BeautifulSoup
+    from markdownify import markdownify
+
+    soup = BeautifulSoup(html, "html.parser")
+    # Medium's read counter, not a picture.
+    for img in soup.select('img[src*="medium.com/_/stat"]'):
+        img.decompose()
+    # An embed is an iframe whose own address is in its query string.
+    for frame in soup.find_all("iframe"):
+        src = frame.get("src", "")
+        target = parse_qs(urlparse(src).query).get("url", [src])[0]
+        link = soup.new_tag("a", href=target)
+        link.string = target
+        paragraph = soup.new_tag("p")
+        paragraph.append(link)
+        frame.replace_with(paragraph)
+    for caption in soup.find_all("figcaption"):
+        caption.name = "p"
+    text = markdownify(str(soup), heading_style="ATX", bullets="-")
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def fetch_rss_posts(username: str) -> list[Post]:
+    url = f"https://medium.com/feed/@{username}"
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urlopen(request, timeout=45) as response:
+            return parse_rss(response.read())
+    except (HTTPError, URLError, ElementTree.ParseError) as exc:
+        sys.exit(f"Could not read {url}: {exc}. Was the Medium username changed?")
+
+
+def parse_rss(xml: bytes) -> list[Post]:
+    posts = []
+    for item in ElementTree.fromstring(xml).iter("item"):
+        html = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded")
+        if not html:
+            continue
+        title = (item.findtext("title") or "").strip()
+        posts.append(
+            Post(
+                article_id=(item.findtext("guid") or "").rstrip("/").split("/")[-1],
+                title=title,
+                url=(item.findtext("link") or "").split("?")[0],
+                published_at=parsedate_to_datetime(item.findtext("pubDate"))
+                .astimezone(timezone.utc)
+                .replace(tzinfo=None),
+                tags=[c.text for c in item.findall("category") if c.text],
+                markdown=f"# {title}\n\n{html_to_markdown(html)}",
+            )
+        )
+    return posts
+
+
+def fetch_api_posts(username: str) -> list:
+    api_key = os.getenv("RAPIDAPI_KEY")
+    if not api_key:
+        sys.exit("RAPIDAPI_KEY not found in environment.")
+    try:
+        from medium_api import Medium
+    except ImportError:
+        sys.exit("medium-api is required. Install it with `pip install medium-api`.")
+    user = Medium(api_key).user(username=username)
+    user.fetch_articles(markdown=True)
+    return list(user.articles or [])
+
+
+def next_order(out_dir: Path) -> int:
+    """The number after the highest one used. Numbering by position in the
+    fetched list reused numbers, and with them another post's image folder."""
+    names = [p.name for p in out_dir.glob("*.md")]
+    used = [int(m.group(1)) for name in names if (m := re.match(r"(\d+) - ", name))]
+    used += [int(p.name) for p in (out_dir / "images").glob("*") if p.name.isdigit()]
+    return max(used, default=0) + 1
 
 
 def sanitize_title(title: str, fallback: str) -> str:
@@ -133,7 +219,7 @@ def collect_existing_article_ids(out_dir: Path) -> Set[str]:
 
 
 def upgrade_medium_image_url(url: str) -> str:
-    if "miro.medium.com" not in url:
+    if "miro.medium.com" not in url and "cdn-images-1.medium.com" not in url:
         return url
 
     upgraded = re.sub(r"resize:[^/]+", "resize:fit:2400", url)
@@ -260,11 +346,13 @@ def export_articles(
     saved_paths = []
     skipped = 0
 
-    for idx, article in enumerate(ordered_articles, start=1):
+    idx = next_order(out_dir) - 1
+    for article in ordered_articles:
         if article.article_id and article.article_id.lower() in existing_ids:
             skipped += 1
             continue
 
+        idx += 1
         title = article.title or f"Untitled {article.article_id}"
         sanitized = sanitize_title(title, fallback=f"article-{article.article_id or idx}")
         prefix = f"{idx:0{order_width}d}" if prepend_order else ""
@@ -292,19 +380,11 @@ def export_articles(
 def main() -> None:
     args = build_parser().parse_args()
 
-    api_key = os.getenv("RAPIDAPI_KEY")
-    if not api_key:
-        sys.exit("RAPIDAPI_KEY not found in environment.")
-
-    medium = Medium(api_key)
-    user = medium.user(username=args.username)
-
-    # Populate user.articles with info + markdown.
-    user.fetch_articles(markdown=True)
-
-    if not user.articles:
-        print(f"No articles found for {args.username}.")
-        return
+    found = (fetch_rss_posts if args.source == "rss" else fetch_api_posts)(args.username)
+    if not found:
+        # An account with posts never answers with none: say so instead of
+        # reporting a backup that did not happen.
+        sys.exit(f"No articles found for {args.username}.")
 
     out_dir = Path(args.out_dir)
     images_dir = Path(args.images_dir) if args.images_dir else out_dir / "images"
@@ -312,12 +392,12 @@ def main() -> None:
         images_dir.mkdir(parents=True, exist_ok=True)
 
     articles = sorted(
-        user.articles,
+        found,
         key=lambda art: (
             art.published_at if isinstance(art.published_at, datetime) else datetime.max
         ),
     )
-    order_width = max(1, len(str(len(articles))))
+    order_width = 2
 
     existing_ids = collect_existing_article_ids(out_dir)
     print(
@@ -345,7 +425,6 @@ def main() -> None:
     if skipped:
         print(f"\nSkipped {skipped} posts already in {out_dir}.")
 
-    print(f"\nNumber of pinned articles: {user.total_pinned_articles}")
 
 
 if __name__ == "__main__":

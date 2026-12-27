@@ -4,21 +4,21 @@
 
 With over 160+ Figmas, of course I have some favorites. I meant to do a video about this, but if I don't... at least I have this post!
 
-<!-- Image Source: https://miro.medium.com/1*E5C46nI_jSBJxrIVbjz7jA.png | Local: images/13/img-01.png -->
-![](images/13/img-01.png)
+<!-- Image Source: https://miro.medium.com/1*E5C46nI_jSBJxrIVbjz7jA.png | Local: images/36/img-01.png -->
+![](images/36/img-01.png)
 
 You can tell a lot about me based on my taste in anime/waifus. So beforehand, sorry for oversharing! Let's goooooooo
 
 ## Best Waifu Tier
 
-<!-- Image Source: https://miro.medium.com/1*U5rTqeJzlANTtewY-XBhPw.png | Local: images/13/img-02.png -->
-![](images/13/img-02.png)
+<!-- Image Source: https://miro.medium.com/1*U5rTqeJzlANTtewY-XBhPw.png | Local: images/36/img-02.png -->
+![](images/36/img-02.png)
 
-<!-- Image Source: https://miro.medium.com/1*0z1XAny3iM8G-P4_X9N6FQ.png | Local: images/13/img-03.png -->
-![](images/13/img-03.png)
+<!-- Image Source: https://miro.medium.com/1*0z1XAny3iM8G-P4_X9N6FQ.png | Local: images/36/img-03.png -->
+![](images/36/img-03.png)
 
-<!-- Image Source: https://miro.medium.com/1*uP3PfhOL8_umVcThbZXrPw.png | Local: images/13/img-04.png -->
-![](images/13/img-04.png)
+<!-- Image Source: https://miro.medium.com/1*uP3PfhOL8_umVcThbZXrPw.png | Local: images/36/img-04.png -->
+![](images/36/img-04.png)
 
 > I would expect a reaction like: "Nyaruko? understandable. Dark Magician? A classic. Aqua??? Why???"
 
@@ -32,14 +32,14 @@ You can tell a lot about me based on my taste in anime/waifus. So beforehand, so
 
 ## Armor Tier
 
-<!-- Image Source: https://miro.medium.com/1*yUmBkU7eQU7XNsjxfTrFgg.png | Local: images/13/img-05.png -->
-![](images/13/img-05.png)
+<!-- Image Source: https://miro.medium.com/1*yUmBkU7eQU7XNsjxfTrFgg.png | Local: images/36/img-05.png -->
+![](images/36/img-05.png)
 
-<!-- Image Source: https://miro.medium.com/1*jgfqbtDdOaF7yIZOH_5JtA.png | Local: images/13/img-06.png -->
-![](images/13/img-06.png)
+<!-- Image Source: https://miro.medium.com/1*jgfqbtDdOaF7yIZOH_5JtA.png | Local: images/36/img-06.png -->
+![](images/36/img-06.png)
 
-<!-- Image Source: https://miro.medium.com/1*HsG-N-JB4ofNZ-ugbd7yrw.png | Local: images/13/img-07.png -->
-![](images/13/img-07.png)
+<!-- Image Source: https://miro.medium.com/1*HsG-N-JB4ofNZ-ugbd7yrw.png | Local: images/36/img-07.png -->
+![](images/36/img-07.png)
 
 - [Labrys](https://myfigurecollection.net/item/117923): Everyone loves toasters with a detachable axe that looks like butterfly wings. Also armor and rocket punches.
 
@@ -51,14 +51,14 @@ You can tell a lot about me based on my taste in anime/waifus. So beforehand, so
 
 ## I Can (Not) Explain Tier
 
-<!-- Image Source: https://miro.medium.com/1*NAdWvrJ4-07FNab_FMLzVw.png | Local: images/13/img-08.png -->
-![](images/13/img-08.png)
+<!-- Image Source: https://miro.medium.com/1*NAdWvrJ4-07FNab_FMLzVw.png | Local: images/36/img-08.png -->
+![](images/36/img-08.png)
 
-<!-- Image Source: https://miro.medium.com/1*B30dB2UwN4I6P5jSRCAn6w.png | Local: images/13/img-09.png -->
-![](images/13/img-09.png)
+<!-- Image Source: https://miro.medium.com/1*B30dB2UwN4I6P5jSRCAn6w.png | Local: images/36/img-09.png -->
+![](images/36/img-09.png)
 
-<!-- Image Source: https://miro.medium.com/1*HeHvsm7FR8ZKZSG7fCB4HA.png | Local: images/13/img-10.png -->
-![](images/13/img-10.png)
+<!-- Image Source: https://miro.medium.com/1*HeHvsm7FR8ZKZSG7fCB4HA.png | Local: images/36/img-10.png -->
+![](images/36/img-10.png)
 
 > Cute is justice
 
@@ -72,11 +72,11 @@ You can tell a lot about me based on my taste in anime/waifus. So beforehand, so
 
 ## Tied at 10 Position Tier
 
-<!-- Image Source: https://miro.medium.com/1*BrNFPqJY4tnYEJq8wx8PAQ.png | Local: images/13/img-11.png -->
-![](images/13/img-11.png)
+<!-- Image Source: https://miro.medium.com/1*BrNFPqJY4tnYEJq8wx8PAQ.png | Local: images/36/img-11.png -->
+![](images/36/img-11.png)
 
-<!-- Image Source: https://miro.medium.com/1*CshBUmsRhGkVNAcwEtMxvg.png | Local: images/13/img-12.png -->
-![](images/13/img-12.png)
+<!-- Image Source: https://miro.medium.com/1*CshBUmsRhGkVNAcwEtMxvg.png | Local: images/36/img-12.png -->
+![](images/36/img-12.png)
 
 > This could be either place 10 or 1 depending on the mood.
 
@@ -88,14 +88,14 @@ You can tell a lot about me based on my taste in anime/waifus. So beforehand, so
 
 ## Honorable Mentions
 
-<!-- Image Source: https://miro.medium.com/1*txOxEfc6s22z7uMbrmaPAg.png | Local: images/13/img-13.png -->
-![](images/13/img-13.png)
+<!-- Image Source: https://miro.medium.com/1*txOxEfc6s22z7uMbrmaPAg.png | Local: images/36/img-13.png -->
+![](images/36/img-13.png)
 
-<!-- Image Source: https://miro.medium.com/1*JwWyP0u7nti7RMQE8LgdNA.png | Local: images/13/img-14.png -->
-![](images/13/img-14.png)
+<!-- Image Source: https://miro.medium.com/1*JwWyP0u7nti7RMQE8LgdNA.png | Local: images/36/img-14.png -->
+![](images/36/img-14.png)
 
-<!-- Image Source: https://miro.medium.com/1*75x6fN6yiSaszUYAsAcfqw.png | Local: images/13/img-15.png -->
-![](images/13/img-15.png)
+<!-- Image Source: https://miro.medium.com/1*75x6fN6yiSaszUYAsAcfqw.png | Local: images/36/img-15.png -->
+![](images/36/img-15.png)
 
 > Do I like Madoka Magica because of the figures or do I like the figures because of Madoka Magica?
 
@@ -105,14 +105,14 @@ You can tell a lot about me based on my taste in anime/waifus. So beforehand, so
 
 - [Dusty](https://myfigurecollection.net/item/346557): Love the design and the poses you can make with her. I got recently [Coucy](https://myfigurecollection.net/item/462172) and I thought I would like it more, but no.
 
-<!-- Image Source: https://miro.medium.com/1*5O6fW0wfFUOqPvs18Zwtfw.png | Local: images/13/img-16.png -->
-![](images/13/img-16.png)
+<!-- Image Source: https://miro.medium.com/1*5O6fW0wfFUOqPvs18Zwtfw.png | Local: images/36/img-16.png -->
+![](images/36/img-16.png)
 
-<!-- Image Source: https://miro.medium.com/1*syliJU6AOZs3FBJNxR-6YQ.png | Local: images/13/img-17.png -->
-![](images/13/img-17.png)
+<!-- Image Source: https://miro.medium.com/1*syliJU6AOZs3FBJNxR-6YQ.png | Local: images/36/img-17.png -->
+![](images/36/img-17.png)
 
-<!-- Image Source: https://miro.medium.com/1*jD92H_ukDm1pAw8X-Lam3g.png | Local: images/13/img-18.png -->
-![](images/13/img-18.png)
+<!-- Image Source: https://miro.medium.com/1*jD92H_ukDm1pAw8X-Lam3g.png | Local: images/36/img-18.png -->
+![](images/36/img-18.png)
 
 > Soulless machines... at least one of them.
 

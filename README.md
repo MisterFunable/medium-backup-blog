@@ -2,15 +2,13 @@
 
 Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markdown + images) into `site/`, then deploys to GitHub Pages. The sync pipeline guarantees local copies of every post, predictable URLs, and a posts manifest for the landing page hero/feed.
 
-**📚 [Medium API Documentation](./docs/medium-api/)** - Complete setup guide, use cases, and API reference for the Medium backup system.
-
 ## Repository Layout
 
 ```
 .
 ├── AGENTS.md                  # Engineering playbook for GPT collaborators
 ├── exports/medium_posts/      # Source markdown + images (read-only inputs)
-├── fetch_medium_posts.py      # Medium API exporter that populates exports/
+├── fetch_medium_posts.py      # Medium feed exporter that populates exports/
 ├── site/                      # Astro project (actual website)
 │   ├── scripts/syncPosts.mjs  # Copies markdown/images into src/
 │   ├── src/content/posts/     # Generated copies with frontmatter
@@ -25,11 +23,8 @@ Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markd
 ## Prerequisites
 
 - Node.js 20.10.0 (install via `asdf install` to honor `.tool-versions`)
-- Python 3.8+ with `medium-api` library (`pip install medium-api`)
-- RapidAPI key for Medium API (see [Setup Guide](./docs/medium-api/setup-guide.md))
-- GitHub repository (e.g., `github.com/MisterFunable/blog`)
-
-**New to the Medium API?** Start with the [Quick Start Guide](./docs/medium-api/QUICK_START.md).
+- Python 3.10+ (`make install-python`). No API key needed: new posts come from the public Medium feed.
+- GitHub repository (`github.com/MisterFunable/medium-backup-blog`)
 
 ## Workflow
 
@@ -66,48 +61,12 @@ Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markd
 
 1. **Commit & push**  
    - Commit the entire repo (including `site/` and top-level configs).  
-   - Push to `main` on GitHub (`https://github.com/MisterFunable/blog`).
+   - Push to `main` on GitHub (`https://github.com/MisterFunable/medium-backup-blog`).
 
-2. **Add the workflow**  
-   Create `site/.github/workflows/deploy.yml`:
-   ```yaml
-   name: Deploy Astro site to GitHub Pages
-
-   on:
-     push:
-       branches: [main]
-
-   jobs:
-     build:
-       runs-on: ubuntu-latest
-       defaults:
-         run:
-           working-directory: site
-       steps:
-         - uses: actions/checkout@v4
-         - uses: actions/setup-node@v4
-           with:
-             node-version: 20
-             cache: npm
-         - run: npm install
-         - run: npm run build
-         - uses: actions/upload-pages-artifact@v3
-           with:
-             path: site/dist
-
-     deploy:
-       needs: build
-       runs-on: ubuntu-latest
-       permissions:
-         pages: write
-         id-token: write
-       environment:
-         name: github-pages
-         url: ${{ steps.deployment.outputs.page_url }}
-       steps:
-         - id: deployment
-           uses: actions/deploy-pages@v4
-   ```
+2. **Workflows** (already in `.github/workflows/`)
+   - `deploy.yml` builds and deploys on every push to `main`.
+   - `sync-posts.yml` runs weekly: it fetches new posts, commits them and deploys.
+   - GitHub switches scheduled workflows off after 60 days without repository activity. The sync re-enables itself on each run; if it is ever off, turn it back on in the Actions tab.
 
 3. **Enable Pages**  
    - In the GitHub repo: **Settings → Pages → Build and deployment → GitHub Actions**.
@@ -120,7 +79,6 @@ Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markd
 
 1. Fetch new posts from Medium:
    ```bash
-   export RAPIDAPI_KEY="your-key"
    make fetch
    # or: python fetch_medium_posts.py --download-images --prepend-order
    ```
@@ -132,7 +90,10 @@ Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markd
 3. Commit the regenerated files in `site/`.
 4. Push to `main` → GitHub Actions redeploys automatically.
 
-**New tags from Medium?** Re-run `make fetch` to pull updated tags, then `make sync` to propagate them.
+The feed only carries the 10 newest posts. To import older ones, use the paid API instead:
+`pip install medium-api`, set `RAPIDAPI_KEY`, then run
+`python fetch_medium_posts.py --source api --download-images --prepend-order`.
+Posts that are already exported are skipped.
 
 ## Useful Commands
 

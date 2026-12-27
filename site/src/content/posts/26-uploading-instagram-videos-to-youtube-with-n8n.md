@@ -3,7 +3,7 @@ title: "Uploading Instagram Videos to YouTube with n8n"
 description: "Uploading Instagram Videos to YouTube with n8n After the Instagram to Twitter workflow, this one was kind of inevitable. Most of my latest content goes to Instagram first since I c"
 permalink: "uploading-instagram-videos-to-youtube-with-n8n"
 order: 26
-publishedAt: "2026-01-17T18:48:09.000Z"
+publishedAt: "2026-01-17T14:48:09.000Z"
 readingTime: 4
 heroImage: "/medium-backup-blog/medium-assets/26/img-01.png"
 sourceUrl: "https://funable.medium.com/uploading-instagram-videos-to-youtube-with-n8n-6df5ad3c2523"

@@ -1,6 +1,6 @@
 SITE_DIR := site
 
-.PHONY: help install install-python install-node sync dev build preview check fetch clean
+.PHONY: help install install-python install-node sync dev build preview check test fetch clean
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-18s %s\n", $$1, $$2}'
@@ -28,8 +28,11 @@ preview: ## Serve the production build locally
 check: ## Run astro check (types + content schema)
 	cd $(SITE_DIR) && npm run check
 
-fetch: ## Fetch posts from Medium (requires RAPIDAPI_KEY)
+fetch: ## Fetch new posts from the Medium feed
 	python fetch_medium_posts.py --download-images --prepend-order
+
+test: ## Test the Medium exporter
+	python -m unittest discover -s tests
 
 clean: ## Remove build artifacts
 	rm -rf $(SITE_DIR)/dist $(SITE_DIR)/.astro

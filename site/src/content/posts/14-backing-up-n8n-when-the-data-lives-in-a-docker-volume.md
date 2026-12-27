@@ -3,7 +3,7 @@ title: "Backing Up N8N When the Data Lives in a Docker Volume"
 description: "Backing Up N8N When the Data Lives in a Docker Volume I got a new MacBook and wanted my N8N instance to come with me. So I needed to move my workflows and credentials under n8n"
 permalink: "backing-up-n8n-when-the-data-lives-in-a-docker-volume"
 order: 14
-publishedAt: "2025-12-06T18:11:55.000Z"
+publishedAt: "2025-12-06T14:11:55.000Z"
 readingTime: 5
 heroImage: "/medium-backup-blog/medium-assets/14/img-01.png"
 sourceUrl: "https://funable.medium.com/backing-up-n8n-when-the-data-lives-in-a-docker-volume-62e200d79172"

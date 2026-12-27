@@ -68,7 +68,10 @@ const extractMetadata = (markdown) => {
 
   const sourceUrl = sourceMatch ? sourceMatch[1].trim() : '';
   const publishedAtRaw = publishedMatch ? publishedMatch[1].trim() : '';
-  const publishedAt = new Date(publishedAtRaw);
+  // Medium's times are UTC, written without a zone. Read as local time they
+  // moved with the machine, so every run rewrote every post.
+  const zoned = /(?:Z|[+-]\d{2}:?\d{2})$/.test(publishedAtRaw);
+  const publishedAt = new Date(zoned || !publishedAtRaw ? publishedAtRaw : `${publishedAtRaw}Z`);
   const heroImageRelative = firstImageMatch ? firstImageMatch[2].replace(/^images\//, '') : null;
   const tags = tagsMatch
     ? tagsMatch[1].split(',').map((t) => t.trim()).filter(Boolean)

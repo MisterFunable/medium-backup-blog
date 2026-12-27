@@ -3,7 +3,7 @@ title: "Getting Instagram Posts with N8N (The Simple Way Part 2 The Final Part)"
 description: "Getting Instagram Posts with N8N (The Simple Way Part 2: The Final Part) And finally... this is the post where we actually get to Twitter (X). The workflow runs on a schedule, chec"
 permalink: "getting-instagram-posts-with-n8n-the-simple-way-part-2-the-final-part"
 order: 20
-publishedAt: "2025-12-31T16:43:34.000Z"
+publishedAt: "2025-12-31T12:43:34.000Z"
 readingTime: 2
 heroImage: "/medium-backup-blog/medium-assets/20/img-01.png"
 sourceUrl: "https://funable.medium.com/getting-instagram-posts-with-n8n-the-simple-way-part-2-the-final-part-fdad1e999d74"

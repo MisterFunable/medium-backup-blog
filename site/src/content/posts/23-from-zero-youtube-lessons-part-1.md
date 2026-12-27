@@ -3,7 +3,7 @@ title: "From Zero — YouTube Lessons Part 1"
 description: "From Zero YouTube Lessons Part 1 The Hell Known As YouTube A series where I share what I've learned about growing a YouTube channel. Practical advice, personal takes, and lessons f"
 permalink: "from-zero-youtube-lessons-part-1"
 order: 23
-publishedAt: "2026-01-03T23:46:43.000Z"
+publishedAt: "2026-01-03T19:46:43.000Z"
 readingTime: 5
 heroImage: "/medium-backup-blog/medium-assets/23/img-01.png"
 sourceUrl: "https://funable.medium.com/from-zero-youtube-lessons-part-1-efd9a93f2d1b"

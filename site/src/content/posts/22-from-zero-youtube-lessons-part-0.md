@@ -3,7 +3,7 @@ title: "From Zero — YouTube Lessons Part 0"
 description: "From Zero YouTube Lessons Part 0 Moving On and Starting Over My channel got removed, and I don't want this to be the \"I peaked in high school\" kind of post. I want to learn and"
 permalink: "from-zero-youtube-lessons-part-0"
 order: 22
-publishedAt: "2026-01-03T18:56:44.000Z"
+publishedAt: "2026-01-03T14:56:44.000Z"
 readingTime: 4
 heroImage: "/medium-backup-blog/medium-assets/22/img-01.png"
 sourceUrl: "https://funable.medium.com/from-zero-youtube-lessons-part-0-822bb8a9c883"

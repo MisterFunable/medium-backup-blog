@@ -3,7 +3,7 @@ title: "Why Your AI Images Look Worse After Each Iteration"
 description: "Why Your AI Images Look Worse After Each Iteration And What To Do About It So I've been playing with AI image generation for a while now. And I've been facing something really anno"
 permalink: "why-your-ai-images-look-worse-after-each-iteration"
 order: 25
-publishedAt: "2026-01-13T03:02:51.000Z"
+publishedAt: "2026-01-12T23:02:51.000Z"
 readingTime: 4
 heroImage: "/medium-backup-blog/medium-assets/25/img-01.png"
 sourceUrl: "https://funable.medium.com/why-your-ai-images-look-worse-after-each-iteration-b66abc24fced"

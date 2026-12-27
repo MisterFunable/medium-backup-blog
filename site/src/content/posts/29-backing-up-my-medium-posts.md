@@ -3,7 +3,7 @@ title: "Backing Up My Medium Posts"
 description: "Backing Up My Medium Posts Because I Don't Trust Platforms Anymore Shout out to YouTube, for teaching me that platforms can just... decide things. TL;DR : code here. I've been writ"
 permalink: "backing-up-my-medium-posts"
 order: 29
-publishedAt: "2026-02-15T23:45:04.000Z"
+publishedAt: "2026-02-15T19:45:04.000Z"
 readingTime: 3
 heroImage: "/medium-backup-blog/medium-assets/29/img-01.png"
 sourceUrl: "https://funable.medium.com/backing-up-my-medium-posts-4fa884d9c138"

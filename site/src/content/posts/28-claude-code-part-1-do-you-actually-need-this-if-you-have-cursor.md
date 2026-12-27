@@ -3,7 +3,7 @@ title: "Claude Code (Part 1) Do You Actually Need This If You Have Cursor"
 description: "Claude Code (Part 1): Do You Actually Need This If You Have Cursor? What It Is, How It Fits Next to Cursor, and How to Track Usage Cursor is great inside the editor. Claude Code is"
 permalink: "claude-code-part-1-do-you-actually-need-this-if-you-have-cursor"
 order: 28
-publishedAt: "2026-01-24T01:57:00.000Z"
+publishedAt: "2026-01-23T21:57:00.000Z"
 readingTime: 7
 heroImage: "/medium-backup-blog/medium-assets/28/img-01.png"
 sourceUrl: "https://funable.medium.com/claude-code-part-1-do-you-actually-need-this-if-you-have-cursor-30b902668de4"
