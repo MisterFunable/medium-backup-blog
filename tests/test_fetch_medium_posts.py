@@ -1,6 +1,7 @@
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -39,6 +40,48 @@ class NextOrder(unittest.TestCase):
             self.assertEqual(f.next_order(out), 4)
             (out / "images" / "07").mkdir(parents=True)
             self.assertEqual(f.next_order(out), 8)
+
+
+class Images(unittest.TestCase):
+    CAPTION = 'By [Ana](https://ana.test/x%5B%5D=1)'
+
+    def reply(self, kind, data=b"data"):
+        response = mock.MagicMock()
+        response.__enter__.return_value = response
+        response.read.return_value = data
+        response.headers = {"Content-Type": kind}
+        return mock.patch.object(f, "urlopen", return_value=response)
+
+    def test_a_link_in_the_caption_is_not_the_image(self):
+        with tempfile.TemporaryDirectory() as d, self.reply("image/png") as get:
+            out = Path(d)
+            text = f.process_markdown_images(
+                f"![{self.CAPTION}](https://miro.medium.com/a.png)", True, out / "images/01", out
+            )
+            self.assertEqual(get.call_args.args[0].full_url, "https://miro.medium.com/a.png")
+            self.assertIn(f"![{self.CAPTION}](images/01/img-01.png)", text)
+
+    def test_a_web_page_is_never_saved_as_a_picture(self):
+        for kind in ("text/html; charset=utf-8", "image/svg+xml"):
+            with tempfile.TemporaryDirectory() as d, self.reply(kind):
+                self.assertIsNone(f.download_image("https://x.test/a.png", Path(d), "img-01"))
+                self.assertEqual(list(Path(d).iterdir()), [])
+
+    def test_repair_replaces_the_saved_page_with_the_picture(self):
+        with tempfile.TemporaryDirectory() as d, self.reply("image/png"):
+            out = Path(d)
+            folder = out / "images" / "07"
+            folder.mkdir(parents=True)
+            (folder / "img-01.html").write_text("page")
+            post = out / "07 - Post.md"
+            post.write_text(
+                "<!-- Image Source: https://ana.test | Local: images/07/img-01.html -->\n"
+                "![By [Ana](images/07/img-01.html)](https://miro.medium.com/a.png)\n"
+            )
+            self.assertEqual(f.repair_images(out, out / "images"), 1)
+            self.assertIn("![By [Ana](https://ana.test)](images/07/img-02.png)", post.read_text())
+            self.assertEqual([p.name for p in folder.iterdir()], ["img-02.png"])
+            self.assertEqual(f.repair_images(out, out / "images"), 0)
 
 
 if __name__ == "__main__":

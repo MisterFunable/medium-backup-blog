@@ -1,2 +1,2 @@
-beautifulsoup4>=4.12
-markdownify>=0.14
+beautifulsoup4==4.15.0
+markdownify==1.2.4

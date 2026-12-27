@@ -30,9 +30,18 @@ from xml.etree import ElementTree
 
 INVALID_FILENAME_CHARS = r'[\\/*?:"<>|]'
 SOURCE_LINE_PATTERN = re.compile(r"<!--\s*Source:\s*(.*?)\s*-->")
+# Medium puts the caption in the alt text, and a caption can hold links:
+# ![Photo by [Ana](https://ana.test)](https://miro.medium.com/a.png)
 IMAGE_PATTERN = re.compile(
-    r"!\[(?P<alt>[^\]]*)\]\((?P<url>[^)\s]+)(?:\s+\"[^\"]*\")?\)"
+    r"!\[(?P<alt>(?:[^\[\]]|\[[^\[\]]*\])*)\]\((?P<url>[^)\s]+)(?:\s+\"[^\"]*\")?\)"
 )
+# What the exporter wrote when it took the caption's link for the image: the
+# linked page saved as img-NN.html, and the picture left on Medium's servers.
+MISREAD_IMAGE_PATTERN = re.compile(
+    r"<!-- Image Source: (?P<link>\S+)(?: \| Local: (?P<local>\S+))? -->\n"
+    r"(?P<image>!\[[^\[\]\n]*\[[^\n]*\]\(https?://[^)\s]+\))"
+)
+IMAGE_EXTENSIONS = {".jpg", ".png", ".webp", ".gif", ".avif"}
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -64,6 +73,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--download-images",
         action="store_true",
         help="Download every image referenced in the markdown body.",
+    )
+    parser.add_argument(
+        "--repair-images",
+        action="store_true",
+        help="Mirror images that earlier exports left on Medium, then exit.",
     )
     parser.add_argument(
         "--images-dir",
@@ -255,6 +269,16 @@ def download_image(url: str, dest_dir: Path, base_name: str) -> Path | None:
         return None
 
     extension = determine_extension(url, content_type)
+    # These files are published on the blog, so a web page or an SVG, which can
+    # both carry scripts, must never be saved as a picture.
+    kind = (content_type or "").split(";")[0].strip().lower()
+    if extension not in IMAGE_EXTENSIONS or not (
+        kind in {"", "application/octet-stream"}
+        or (kind.startswith("image/") and "svg" not in kind)
+    ):
+        print(f"[warn] Not a picture ({kind}): {url}", file=sys.stderr)
+        return None
+
     dest_path = dest_dir / f"{base_name}{extension}"
     dest_path.write_bytes(data)
     return dest_path
@@ -265,17 +289,20 @@ def process_markdown_images(
     download_images: bool,
     article_images_dir: Path | None,
     markdown_dir: Path,
+    first_image: int = 1,
 ) -> str:
     if not download_images or article_images_dir is None:
         return markdown_text
 
     cache: dict[str, str] = {}
-    image_counter = 1
+    image_counter = first_image
 
     def replacement(match: re.Match[str]) -> str:
         nonlocal image_counter
         alt = match.group("alt")
         raw_url = match.group("url").strip()
+        if not raw_url.startswith(("http://", "https://")):
+            return match.group(0)  # already local
         remote_url = upgrade_medium_image_url(raw_url)
         display_target = remote_url
         comment = f"<!-- Image Source: {remote_url}"
@@ -300,6 +327,50 @@ def process_markdown_images(
         return f"{comment}\n![{alt}]({display_target})"
 
     return IMAGE_PATTERN.sub(replacement, markdown_text)
+
+
+def repair_images(out_dir: Path, images_dir: Path) -> int:
+    """Mirror the pictures that captions with links kept out of the backup."""
+    repaired = 0
+    for md_file in sorted(out_dir.glob("*.md")):
+        text = md_file.read_text(encoding="utf-8")
+        order = re.match(r"(\d+) - ", md_file.name)
+        if not order or not MISREAD_IMAGE_PATTERN.search(text):
+            continue
+        folder = images_dir / order.group(1)
+        used = [
+            int(m.group(1))
+            for path in folder.glob("img-*")
+            if (m := re.match(r"img-(\d+)", path.name))
+        ]
+        pages: Set[str] = set()
+
+        def restore(match: re.Match[str]) -> str:
+            nonlocal repaired
+            image, local = match.group("image"), match.group("local")
+            if local:
+                pages.add(local)
+                image = image.replace(f"({local})", f"({match.group('link')})")
+            fixed = process_markdown_images(
+                image,
+                download_images=True,
+                article_images_dir=folder,
+                markdown_dir=out_dir,
+                first_image=max(used, default=0) + 1,
+            )
+            if "| Local: " not in fixed:
+                return match.group(0)
+            used.append(max(used, default=0) + 1)
+            repaired += 1
+            return fixed
+
+        fixed_text = MISREAD_IMAGE_PATTERN.sub(restore, text)
+        md_file.write_text(fixed_text, encoding="utf-8")
+        for page in pages:
+            path = out_dir / page
+            if page.endswith(".html") and page not in fixed_text and path.exists():
+                path.unlink()
+    return repaired
 
 
 def build_markdown_payload(
@@ -379,6 +450,12 @@ def export_articles(
 
 def main() -> None:
     args = build_parser().parse_args()
+
+    if args.repair_images:
+        target = Path(args.out_dir)
+        images = Path(args.images_dir) if args.images_dir else target / "images"
+        print(f"Mirrored {repair_images(target, images)} images.")
+        return
 
     found = (fetch_rss_posts if args.source == "rss" else fetch_api_posts)(args.username)
     if not found:

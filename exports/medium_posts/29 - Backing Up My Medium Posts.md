@@ -36,8 +36,8 @@ I wanted an alternative that's accessible and automatic.
 
 ## The Solution: Medium API (RapidAPI) + Astro
 
-<!-- Image Source: https://misterfunable.github.io/medium-backup-blog/ | Local: images/29/img-02.html -->
-![[Blog Link](images/29/img-02.html)](https://miro.medium.com/1*2qkwnkoBaQRo9-Wy98Y5vg.png)
+<!-- Image Source: https://miro.medium.com/1*2qkwnkoBaQRo9-Wy98Y5vg.png | Local: images/29/img-03.png -->
+![[Blog Link](https://misterfunable.github.io/medium-backup-blog/)](images/29/img-03.png)
 
 Here's the flow:
 

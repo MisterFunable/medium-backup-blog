@@ -4,8 +4,8 @@
 
 Exchanging accessories between Figma figures is common. But what about swapping bodies? Are there alternatives to the standard Archetype She? Like, more... interesting bodies? Yes, and this post covers those options.
 
-<!-- Image Source: https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253 -->
-![Background by [Kulizac](https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253).](https://miro.medium.com/1*VdcqRL9Iphu-Cik1KP8KTg.png)
+<!-- Image Source: https://miro.medium.com/1*VdcqRL9Iphu-Cik1KP8KTg.png | Local: images/10/img-35.png -->
+![Background by [Kulizac](https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253).](images/10/img-35.png)
 
 The artistic expression of the feminine form has been celebrated throughout history, from classical sculptures to modern photography. Now there are new ways to express and compose, and people out there sharing and making things worth admiring. This isn't something to be ashamed of. It's art.
 
@@ -22,8 +22,8 @@ It also allows users to upload pictures and associate products with them, helpin
 
 And one of those pictures was this one:
 
-<!-- Image Source: https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253 -->
-![Uncensored version [here](https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253) (login required). By [Kulizac](https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253).](https://miro.medium.com/1*NxO3lIuUrYatIwkgXLZ87g.png)
+<!-- Image Source: https://miro.medium.com/1*NxO3lIuUrYatIwkgXLZ87g.png | Local: images/10/img-36.png -->
+![Uncensored version [here](https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253) (login required). By [Kulizac](https://myfigurecollection.net/picture/2034948&context%5B%5D=itemId%3A630253).](images/10/img-36.png)
 
 Yeah, a lot of NSFW bodies and multiple characters, some not directly Figma but you get the idea.
 
@@ -36,8 +36,8 @@ In hindsight, I could have just clicked the associated products to see what they
 
 So why did it take me so long to continue my search? I diverted my attention to other figures and then discovered the **S-Style** line from **FREEing**. Thanks to this picture if my memory serves:
 
-<!-- Image Source: https://myfigurecollection.net/picture/2279891&context%5B%5D=itemId%3A676262 -->
-![[Pic](https://myfigurecollection.net/picture/2279891&context%5B%5D=itemId%3A676262) by **R**odimus1138](https://miro.medium.com/1*-Rc4HtsA54CfYKV5HEwP9g.png)
+<!-- Image Source: https://miro.medium.com/1*-Rc4HtsA54CfYKV5HEwP9g.png | Local: images/10/img-37.png -->
+![[Pic](https://myfigurecollection.net/picture/2279891&context%5B%5D=itemId%3A676262) by **R**odimus1138](images/10/img-37.png)
 
 Something more "official", 100% compatible with Figma body, and no articulations. A statue basically. Amazing!
 
@@ -80,8 +80,8 @@ Bodies can range from $20 to $100 USD (and even more), depending on the product 
 
 I made a video about ["How to Buy Anime Figures](https://youtu.be/D4Pi0PO7iio?si=eXdshe5s50YVQhcV)" (in Spanish), one takeaway is you can use [BuyFinder](https://buyfinder.moe/) to search products by name, JAN, or MFC link ([example](https://myfigurecollection.net/item/118087)).
 
-<!-- Image Source: https://buyfinder.moe/figure/actiondolls-figma-01-figma-archetype-she-flesh-color-ver-max-factory | Local: images/10/img-07.html -->
-![[Source](images/10/img-07.html)](https://miro.medium.com/1*fJvh5fm39SHb5O5hnOu1dw.png)
+<!-- Image Source: https://miro.medium.com/1*fJvh5fm39SHb5O5hnOu1dw.png | Local: images/10/img-38.png -->
+![[Source](https://buyfinder.moe/figure/actiondolls-figma-01-figma-archetype-she-flesh-color-ver-max-factory)](images/10/img-38.png)
 
 It checks 54 stores and shows original vs. current prices. Not something you'll use daily, but it prevents overpaying for some items.
 
@@ -143,8 +143,8 @@ Now that I recall, [Mio (XC3)](https://myfigurecollection.net/item/1618550) was 
 
 As with any bootleg/Knockoff, expect mold lines, less overall quality and some articulation issues. Good enough to experiment with.
 
-<!-- Image Source: https://onesixthfigures.forumotion.com/t1336-figma-he-and-she-next-archetypes-bootleg-knockoff | Local: images/10/img-16.html -->
-![From "[Figma He and She Next Archetypes (Bootleg/Knockoff)](images/10/img-16.html)" post](https://miro.medium.com/0*9BeP5NlcSyUFo6Ca.jpg)
+<!-- Image Source: https://miro.medium.com/0*9BeP5NlcSyUFo6Ca.jpg | Local: images/10/img-39.jpg -->
+![From "[Figma He and She Next Archetypes (Bootleg/Knockoff)](https://onesixthfigures.forumotion.com/t1336-figma-he-and-she-next-archetypes-bootleg-knockoff)" post](images/10/img-39.jpg)
 
 ---
 
@@ -192,8 +192,8 @@ Checkout this [fantastic blog](http://blog.livedoor.jp/nobuno88/) covering them:
 
 2. [Review Hobby Base 1/12 Material-chan Fresh/Light Fresh](http://blog.livedoor.jp/nobuno88/archives/1077134148.html)
 
-<!-- Image Source: http://blog.livedoor.jp/nobuno88/archives/1077982375.html | Local: images/10/img-23.html -->
-![[Pic](images/10/img-23.html) by Nobuno88](https://miro.medium.com/1*97YIeJRvurigMyLMGqHs-Q.png)
+<!-- Image Source: https://miro.medium.com/1*97YIeJRvurigMyLMGqHs-Q.png | Local: images/10/img-40.png -->
+![[Pic](http://blog.livedoor.jp/nobuno88/archives/1077982375.html) by Nobuno88](images/10/img-40.png)
 
 <!-- Image Source: https://miro.medium.com/1*wOUGX9PmNuBfdy6v55uvqQ.png | Local: images/10/img-24.png -->
 ![](images/10/img-24.png)
@@ -201,8 +201,8 @@ Checkout this [fantastic blog](http://blog.livedoor.jp/nobuno88/) covering them:
 <!-- Image Source: https://miro.medium.com/1*tXAM4_kZPcGNhWD2xOh3Dw.png | Local: images/10/img-25.png -->
 ![](images/10/img-25.png)
 
-<!-- Image Source: http://blog.livedoor.jp/nobuno88/archives/1077982375.html | Local: images/10/img-23.html -->
-![From "[Review Hobby Base 1/12 Material-chan S Light Fresh](images/10/img-23.html)" post](https://miro.medium.com/1*fWYU1Ne_VDp64OEp98NBDA.png)
+<!-- Image Source: https://miro.medium.com/1*fWYU1Ne_VDp64OEp98NBDA.png | Local: images/10/img-41.png -->
+![From "[Review Hobby Base 1/12 Material-chan S Light Fresh](http://blog.livedoor.jp/nobuno88/archives/1077982375.html)" post](images/10/img-41.png)
 
 ## Fixed Bodies
 
@@ -256,8 +256,8 @@ Lines I'm aware of but haven't tested/checked compatibility:
 
 ## S.H.Figuarts Body-chan
 
-<!-- Image Source: https://myfigurecollection.net/?current=title&title=Body-chan&rootId=0&orEntries%5B%5D=23382&_tb=item&mode=browse&tab=search&output=2&sort=insert&order=desc&year=2025&month=11&domainId=-1 -->
-![[Search query here](https://myfigurecollection.net/?current=title&title=Body-chan&rootId=0&orEntries%5B%5D=23382&_tb=item&mode=browse&tab=search&output=2&sort=insert&order=desc&year=2025&month=11&domainId=-1)](https://miro.medium.com/1*Ja6Tj2dHdu5wcKhOM6aCnQ.png)
+<!-- Image Source: https://miro.medium.com/1*Ja6Tj2dHdu5wcKhOM6aCnQ.png | Local: images/10/img-42.png -->
+![[Search query here](https://myfigurecollection.net/?current=title&title=Body-chan&rootId=0&orEntries%5B%5D=23382&_tb=item&mode=browse&tab=search&output=2&sort=insert&order=desc&year=2025&month=11&domainId=-1)](images/10/img-42.png)
 
 These work well with other Bandai lines like S.H. Figuarts. Figma compatibility is unclear. [Search here](https://myfigurecollection.net/item/572059) for compatibility examples.
 

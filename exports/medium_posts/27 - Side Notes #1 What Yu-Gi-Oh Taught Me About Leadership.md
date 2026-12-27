@@ -114,8 +114,8 @@ At my current level, that tuning ability can feel overpowered. But it only exist
 
 ## The Caveats
 
-<!-- Image Source: https://youtu.be/z8YgTLZIpdw?si=ocvGPrriiNgMuA_w&t=70 | Local: images/27/img-07.html -->
-![[Cuz a have a clear mind~](images/27/img-07.html)](https://miro.medium.com/1*RCg3iH0QBrF_4kUGOFcZFQ.png)
+<!-- Image Source: https://miro.medium.com/1*RCg3iH0QBrF_4kUGOFcZFQ.png | Local: images/27/img-07.png -->
+![[Cuz a have a clear mind~](https://youtu.be/z8YgTLZIpdw?si=ocvGPrriiNgMuA_w&t=70)](images/27/img-07.png)
 
 Because I tend to think clearly and quickly, there's an obvious trap for someone like me: over-relying on myself to start every combo. You either burn yourself out, or if you're managing people, you burn your Tuners.
 
@@ -131,8 +131,8 @@ To live a long life, some inner peace is required. Battles are fun, but some gam
 
 ## In Summary
 
-<!-- Image Source: https://www.youtube.com/watch?v=kj3WS1pT18k | Local: images/27/img-08.html -->
-![**[Limit Over Accel Synchro!](images/27/img-08.html)**](https://miro.medium.com/1*4-a1WPY8jxFPJ4_ZD_jLng.png)
+<!-- Image Source: https://miro.medium.com/1*4-a1WPY8jxFPJ4_ZD_jLng.png | Local: images/27/img-08.png -->
+![**[Limit Over Accel Synchro!](https://www.youtube.com/watch?v=kj3WS1pT18k)**](images/27/img-08.png)
 
 Yusei is the best Yu-Gi-Oh protagonist, and his ending is a solid illustration of everything I'm talking about here. Yes, getting a real job.
 
