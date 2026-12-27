@@ -1,6 +1,6 @@
 ---
-title: "Making a Local Web Server with the DFRobot FireBeetle 2 ESP32-E PlatformIO"
-description: "Making a Local Web Server with the DFRobot FireBeetle 2 ESP32 E and PlatformIO Without any sensors or screens, a small web server as first project seemed fine. If the Arduino IDE f"
+title: "Making a Local Web Server with the DFRobot FireBeetle 2 ESP32-E and PlatformIO"
+description: "Without any sensors or screens, a small web server as first project seemed fine. If the Arduino IDE feels clunky, PlatformIO inside VS Code is much smoother and supports the exact…"
 permalink: "making-a-local-web-server-with-the-dfrobot-firebeetle-2-esp32-e-platformio"
 order: 12
 publishedAt: "2025-12-02T11:45:03.000Z"
@@ -12,12 +12,17 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/making-a-local-web-server-with-the-dfrobot-firebeetle-2-esp32-e-platformio-0bbe6abfa8ab -->
 <!-- Published: 2025-12-02T11:45:03 -->
-# Making a Local Web Server with the DFRobot FireBeetle 2 ESP32-E and PlatformIO
+
 
 Without any sensors or screens, a small web server as first project seemed fine.
 
 <!-- Image Source: https://miro.medium.com/1*PPEvu8Q6roO-uht_8CU0nA.png | Local: /medium-backup-blog/medium-assets/12/img-01.png -->
-![Thanks 🍌  Pro](/medium-backup-blog/medium-assets/12/img-01.png)
+![Thanks 🍌 Pro](/medium-backup-blog/medium-assets/12/img-01.png)
+
+<!-- caption -->
+
+Thanks 🍌  Pro
+
 
 If the Arduino IDE feels clunky, [PlatformIO](https://platformio.org/) inside VS Code is much smoother and supports the exact same code. Most official [PlatformIO example repos](https://github.com/platformio/platformio-examples/tree/develop) follow the same flow you'll see here.
 
@@ -48,6 +53,11 @@ Yes, Blink is the most boring sketch on earth, but nothing is worse than debuggi
 
 <!-- Image Source: https://miro.medium.com/1*nwdpsC0ch-qZarA5bS-f4g.png | Local: /medium-backup-blog/medium-assets/12/img-03.png -->
 ![In the folder](/medium-backup-blog/medium-assets/12/img-03.png)
+
+<!-- caption -->
+
+In the folder
+
 
 1. Open PlatformIO and click **New Project**
 
@@ -100,12 +110,22 @@ void loop() {
 <!-- Image Source: https://miro.medium.com/1*IrG8X1eZE80WUWbr7hcD9w.png | Local: /medium-backup-blog/medium-assets/12/img-05.png -->
 ![Logo > Upload > Check Terminal](/medium-backup-blog/medium-assets/12/img-05.png)
 
+<!-- caption -->
+
+Logo > Upload > Check Terminal
+
+
 Click **Upload** in the **PlatformIO** sidebar and wait for the compile to finish. If the onboard LED blinks, **PlatformIO** can talk to the hardware and you're ready for WiFi work.
 
 Your board (if the same), should look like this:
 
 <!-- Image Source: https://miro.medium.com/1*kSxKL4wKMC97Jwvw_XgXjQ.png | Local: /medium-backup-blog/medium-assets/12/img-06.png -->
 ![But blinking fast, lol](/medium-backup-blog/medium-assets/12/img-06.png)
+
+<!-- caption -->
+
+But blinking fast, lol
+
 
 Once you see that green light blinking, you're good. The board works, PlatformIO can talk to it, and you're ready to move on.
 
@@ -266,6 +286,11 @@ curl http://YOUR_LOCAL_IP/off
 
 <!-- Image Source: https://miro.medium.com/1*6UQyorlRw2bZEw9hEVzAPA.png | Local: /medium-backup-blog/medium-assets/12/img-10.png -->
 ![Monitor output](/medium-backup-blog/medium-assets/12/img-10.png)
+
+<!-- caption -->
+
+Monitor output
+
 
 And yes! The light is On. Congrats champ!
 

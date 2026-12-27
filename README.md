@@ -15,14 +15,14 @@ Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markd
 │   ├── src/data/posts.ts      # Generated post manifest (landing page data)
 │   ├── public/medium-assets/  # Copied image folders
 │   └── README.md              # Site-specific notes
-└── .tool-versions             # Node 20.10.0 pin
+└── .tool-versions             # Node version pin
 ```
 
 > Never edit files under `exports/medium_posts/` manually. Re-run the exporter (`fetch_medium_posts.py`) if you need new content.
 
 ## Prerequisites
 
-- Node.js 20.10.0 (install via `asdf install` to honor `.tool-versions`)
+- Node.js 24 (install via `asdf install` to honor `.tool-versions`)
 - Python 3.10+ (`make install-python`). No API key needed: new posts come from the public Medium feed.
 - GitHub repository (`github.com/MisterFunable/medium-backup-blog`)
 
@@ -42,7 +42,8 @@ Static Astro + Tailwind site that mirrors Mister Funable's Medium exports (markd
    - Copies every `NN - title.md` file into `site/src/content/posts`
    - Injects frontmatter (title, description/excerpt, order, reading time, hero image, source URL)
    - Copies `images/NN/` folders into `site/public/medium-assets/NN`
-   - Builds `site/src/data/posts.ts` so the landing page can list hero/latest/archive cards
+   - Builds `site/src/data/posts.ts` for the post list, feed and sitemap
+   - Makes smaller WebP copies of every picture in `site/public/medium-img` (not committed; the first run takes about 30 seconds)
 
 3. **Develop locally**
    ```bash
@@ -95,6 +96,9 @@ The feed only carries the 10 newest posts. To import older ones, use the paid AP
 `python fetch_medium_posts.py --source api --download-images --prepend-order`.
 Posts that are already exported are skipped.
 
+If a post still shows a picture from Medium's servers, mirror it with
+`python fetch_medium_posts.py --repair-images`.
+
 ## Useful Commands
 
 | Command                 | Description                                               |
@@ -104,6 +108,7 @@ Posts that are already exported are skipped.
 | `npm run build`         | Production build (includes sync step).                    |
 | `npm run preview`       | Serves `dist/` locally.                                   |
 | `npm run check`         | Runs `astro check` to validate types + content schema.    |
+| `npm test`              | Tests search and the handling of HTML inside posts.       |
 
 Need more details? See `site/README.md` for additional context, or update `AGENTS.md` whenever the stack/process changes so future collaborators stay aligned. Happy publishing! 🎉
 

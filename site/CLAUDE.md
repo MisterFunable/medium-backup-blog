@@ -20,7 +20,7 @@ All commands run from the `site/` directory (this directory). A root-level `Make
 | `npm run check` | Astro type + content schema validation |
 | `npm run sync:posts` | Run the sync pipeline alone |
 
-To fetch new posts from Medium (requires `RAPIDAPI_KEY` env var):
+To fetch new posts from the Medium feed (no key needed):
 ```
 python ../fetch_medium_posts.py --download-images --prepend-order
 ```
@@ -41,13 +41,23 @@ The sync script (`scripts/syncPosts.mjs`) is the core pipeline:
 3. Injects YAML frontmatter into markdown copies
 4. Rewrites image paths from `images/NN/` to `${BASE_PATH}medium-assets/NN/`
 5. Generates `src/data/posts.ts` manifest with typed `PostSummary[]` for the landing page
-6. Copies image folders to `public/medium-assets/`
+6. Copies pictures to `public/medium-assets/` and makes resized copies in `public/medium-img/` (git-ignored)
 
 **Never edit files under `exports/medium_posts/`** — they are read-only source material.
 
+### Search
+
+`src/pages/search.json.ts` writes the text of every post at build time. The home page (`src/scripts/search.ts`) fetches it on the first search; matching and ranking live in `src/utils/search.ts`. `/?q=words` opens a search, and tags link there.
+
+### Security
+
+- `Layout.astro` sets a Content-Security-Policy. Everything loads from the blog itself, so a new script, font, image host or embed has to be allowed there, and inline scripts never run.
+- `scripts/markdownPlugin.mjs` prints HTML found inside a post as text and turns embeds into links. Post text is not trusted markup.
+- The exporter and the sync copy pictures only, never web pages or SVG files.
+
 ### Content Collections
 
-Posts use Astro Content Collections with a Zod schema (`src/content/config.ts`). Required frontmatter fields: `title`, `description` (max 320 chars), `permalink`, `order`, `publishedAt`, `readingTime`, `heroImage` (nullable), `sourceUrl`, `tags`.
+Posts use Astro Content Collections with a Zod schema (`src/content.config.ts`). Required frontmatter fields: `title`, `description` (max 320 chars), `permalink`, `order`, `publishedAt`, `readingTime`, `heroImage` (nullable), `sourceUrl`, `tags`.
 
 ### Routing
 
@@ -57,18 +67,18 @@ Posts use Astro Content Collections with a Zod schema (`src/content/config.ts`).
 ### Key Configuration
 
 - `astro.config.mjs`: Sets `site: 'https://misterfunable.github.io'` and `base: '/medium-backup-blog/'`. Tailwind runs via `@tailwindcss/vite` plugin.
-- Node.js 20.10.0 pinned in `.tool-versions`
+- Node.js 24 pinned in `.tool-versions`
 
 ## Styling
 
 Dark theme by default. Design tokens defined in `src/styles/global.css` via `@theme`:
 - `--color-ink: #030712` (background), `--color-lime: #05ff85` (accent)
-- Font: Space Grotesk
-- Custom utility classes: `.glass-card`, `.post-card`, `.medium-link`, `.gradient-text`, `.nav-link`
+- Font: Space Grotesk, self-hosted through Fontsource
+- Custom utility classes: `.glass-card`, `.post-card`, `.post-card__link`, `.skip-link`
 - Markdown content styled via `.richtext` in `@layer base`
 
 Use Tailwind 4 syntax (`@theme`, `@layer`). No separate `tailwind.config.mjs` — configuration is CSS-native.
 
 ## Deployment
 
-GitHub Actions (`.github/workflows/deploy.yml`) builds and deploys to GitHub Pages on push to `main`. The workflow runs `npm install && npm run build` in the `site/` directory, then uploads `site/dist/` as a Pages artifact.
+GitHub Actions (`.github/workflows/deploy.yml`) builds and deploys to GitHub Pages on push to `main`. The workflow runs `npm ci`, the tests and `npm run build` in the `site/` directory, then uploads `site/dist/` as a Pages artifact.

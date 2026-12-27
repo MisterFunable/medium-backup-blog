@@ -1,6 +1,6 @@
 ---
 title: "Marvel Champions Resources"
-description: "Marvel Champions Resources I already have my own page where I dump links and notes, but I wanted something simpler I can share with friends who are just getting into the game. So h"
+description: "I already have my own page where I dump links and notes, but I wanted something simpler I can share with friends who are just getting into the game. So here you go. At first, I…"
 permalink: "marvel-champions-resources"
 order: 16
 publishedAt: "2025-12-21T18:57:54.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/marvel-champions-resources-7f6cef0bffe7 -->
 <!-- Published: 2025-12-21T18:57:54 -->
-# Marvel Champions Resources
+
 
 I already have my own page where I dump links and notes, but I wanted something simpler I can share with friends who are just getting into the game. So here you go.
 

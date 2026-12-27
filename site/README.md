@@ -4,14 +4,14 @@ Static Astro + Tailwind site that mirrors Mister Funable’s Medium exports so e
 
 ## Stack
 
-- [Astro 5](https://astro.build/) (static output)
+- [Astro 7](https://astro.build/) (static output)
 - Tailwind CSS 4 via `@tailwindcss/vite`
 - Astro Content Collections for typed markdown
 - Custom sync script (`scripts/syncPosts.mjs`) to ingest Medium exports and generate a posts manifest
 
 ## Prerequisites
 
-- Node.js 20.10.0 (pinned via `.tool-versions`)
+- Node.js 24 (pinned via `.tool-versions`)
 - Medium exports stored outside the site folder at `../exports/medium_posts`, using the structure produced by the exporter script:
 
 ```

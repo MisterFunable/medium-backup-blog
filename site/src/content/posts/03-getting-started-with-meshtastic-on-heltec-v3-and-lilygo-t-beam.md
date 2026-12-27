@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Meshtastic on Heltec V3 and LILYGO T-Beam"
-description: "Getting Started with Meshtastic on Heltec V3 and LILYGO T Beam A friend gifted me a Heltec V3 , and it immediately pulled me into the Meshtastic rabbit hole. The idea of mesh netwo"
+description: "A friend gifted me a Heltec V3, and it immediately pulled me into the Meshtastic rabbit hole. The idea of mesh networks appeals to me. Communication that doesn't rely on cell…"
 permalink: "getting-started-with-meshtastic-on-heltec-v3-and-lilygo-t-beam"
 order: 3
 publishedAt: "2025-11-14T17:14:19.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://radiohackers.com/getting-started-with-meshtastic-on-heltec-v3-and-lilygo-t-beam-e287f44df7b8 -->
 <!-- Published: 2025-11-14T17:14:19 -->
-# Getting Started with Meshtastic on Heltec V3 and LILYGO T-Beam
+
 
 <!-- Image Source: https://miro.medium.com/1*FRsOzyuY0VMuN2xXRyWrIQ.png | Local: /medium-backup-blog/medium-assets/03/img-01.png -->
 ![](/medium-backup-blog/medium-assets/03/img-01.png)

@@ -1,6 +1,6 @@
 ---
 title: "N8N Instagram Backups with Metadata to Google Drive"
-description: "N8N Instagram Backups with Metadata to Google Drive Descriptions and tags matter. I've just published a new template! I've been doubling down on Instagram since my last channel rem"
+description: "I've just published a new template! I've been doubling down on Instagram since my last channel removal (yeah... it happened again). I learned a few new tricks from that…"
 permalink: "n8n-instagram-backups-with-metadata-to-google-drive"
 order: 31
 publishedAt: "2026-02-17T20:51:01.000Z"
@@ -17,7 +17,7 @@ tags:
 <!-- Source: https://funable.medium.com/n8n-instagram-backups-with-metadata-to-google-drive-f0167bf0af28 -->
 <!-- Published: 2026-02-17T20:51:01 -->
 <!-- Tags: n8n, n8n-workflow, instagram-automation, instagram-backup -->
-# N8N Instagram Backups with Metadata to Google Drive
+
 
 ### Descriptions and tags matter.
 
@@ -61,6 +61,11 @@ This workflow provides a complete backup solution for your Instagram video conte
 
 <!-- Image Source: https://miro.medium.com/1*BZDR9fLcNiTG65c0mFh21Q.png | Local: /medium-backup-blog/medium-assets/31/img-02.png -->
 ![Adding a bigger thumbnail because Substack allows this size as thumbnail](/medium-backup-blog/medium-assets/31/img-02.png)
+
+<!-- caption -->
+
+Adding a bigger thumbnail because Substack allows this size as thumbnail
+
 
 I'm glad that I made this, I'm still exploring a similar YT solution, I have a draft but I'll continue working on it.
 

@@ -1,6 +1,6 @@
 ---
 title: "How (Not) to Work with Local Files in N8N"
-description: "How (Not) to Work with Local Files in N8N I was wondering if it was worth automating video uploads through n8n, so I decided to set up a quick test configuration. I used the Read/W"
+description: "I was wondering if it was worth automating video uploads through n8n, so I decided to set up a quick test configuration. I used the Read/Write Files from Disk node to read the…"
 permalink: "how-not-to-work-with-local-files-in-n8n"
 order: 2
 publishedAt: "2025-11-10T13:03:26.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/how-not-to-work-with-local-files-in-n8n-8c4545a3f2b2 -->
 <!-- Published: 2025-11-10T13:03:26 -->
-# **How (Not) to Work with Local Files in N8N**
+
 
 <!-- Image Source: https://miro.medium.com/1*koqq3Ew5pxyr6gvwTwyvdQ.png | Local: /medium-backup-blog/medium-assets/02/img-01.png -->
 ![](/medium-backup-blog/medium-assets/02/img-01.png)

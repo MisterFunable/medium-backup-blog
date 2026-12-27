@@ -22,3 +22,7 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# built by scripts/syncPosts.mjs
+public/medium-img/
+src/data/images.json

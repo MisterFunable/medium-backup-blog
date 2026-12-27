@@ -1,6 +1,6 @@
 ---
 title: "Why Your AI Images Look Worse After Each Iteration"
-description: "Why Your AI Images Look Worse After Each Iteration And What To Do About It So I've been playing with AI image generation for a while now. And I've been facing something really anno"
+description: "So I've been playing with AI image generation for a while now. And I've been facing something really annoying more and more: the more I iterated over an image with prompts, the…"
 permalink: "why-your-ai-images-look-worse-after-each-iteration"
 order: 25
 publishedAt: "2026-01-12T23:02:51.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/why-your-ai-images-look-worse-after-each-iteration-b66abc24fced -->
 <!-- Published: 2026-01-12T23:02:51 -->
-# Why Your AI Images Look Worse After Each Iteration
+
 
 ### And What To Do About It
 
@@ -57,6 +57,11 @@ Even though I'm using the Nanobana Pro model (which I really like), it still suf
 <!-- Image Source: https://miro.medium.com/1*C1BtkgR0RosVGAV5jkkMXg.gif | Local: /medium-backup-blog/medium-assets/25/img-03.gif -->
 ![My expectations with just a bare idea of what I want](/medium-backup-blog/medium-assets/25/img-03.gif)
 
+<!-- caption -->
+
+My expectations with just a bare idea of what I want
+
+
 ---
 
 ## Why "Clean This Up" Makes It Worse
@@ -75,6 +80,11 @@ And there you have it: a correct answer but poor results.
 
 <!-- Image Source: https://miro.medium.com/1*naWhAImfckEthrpYwicr-A.gif | Local: /medium-backup-blog/medium-assets/25/img-04.gif -->
 ![I WANT CUTE ANIME GIRL](/medium-backup-blog/medium-assets/25/img-04.gif)
+
+<!-- caption -->
+
+I WANT CUTE ANIME GIRL
+
 
 ---
 
@@ -129,6 +139,11 @@ sketchy, harsh shadows.
 
 <!-- Image Source: https://miro.medium.com/1*F1s-DY8cze6LNEXEJy6hZA.png | Local: /medium-backup-blog/medium-assets/25/img-07.png -->
 ![Context eventually.](/medium-backup-blog/medium-assets/25/img-07.png)
+
+<!-- caption -->
+
+Context eventually.
+
 
 If you've already gone through a few iterations and your image looks rough, here are some prompts to try to recover it:
 

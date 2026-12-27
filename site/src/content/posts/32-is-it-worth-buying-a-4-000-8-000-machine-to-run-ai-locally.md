@@ -1,6 +1,6 @@
 ---
-title: "Is It Worth Buying a $4,000–8,000 Machine to Run AI Locally"
-description: "Is It Worth Buying a $4,000–8,000 Machine to Run AI Locally? Yes, another post about running things on your own machine, but in mine I’ll try to discourage you, slowly breaking you"
+title: "Is It Worth Buying a $4,000–8,000 Machine to Run AI Locally?"
+description: "Yes, another post about running things on your own machine, but in mine I’ll try to discourage you, slowly breaking your morale with the harsh reality by walking you through the…"
 permalink: "is-it-worth-buying-a-4-000-8-000-machine-to-run-ai-locally"
 order: 32
 publishedAt: "2026-06-09T04:15:11.000Z"
@@ -18,7 +18,7 @@ tags:
 <!-- Source: https://funable.medium.com/is-it-worth-buying-a-4-000-8-000-machine-to-run-ai-locally-0ab68088a6e0 -->
 <!-- Published: 2026-06-09T04:15:11 -->
 <!-- Tags: local-llm, cursor, ollama, ai-agent, ai -->
-# Is It Worth Buying a $4,000–8,000 Machine to Run AI Locally?
+
 
 Yes, another post about running things on your own machine, but in mine I’ll try to discourage you, slowly breaking your morale with the harsh reality by walking you through the limitations and caveats.
 

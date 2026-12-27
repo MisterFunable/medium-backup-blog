@@ -1,6 +1,6 @@
 ---
-title: "Side Notes #1 What Yu-Gi-Oh Taught Me About Leadership"
-description: "Side Notes 1: What Yu Gi Oh Taught Me About Leadership A series of random thoughts and perceptions I had a recent realization: making people \"shine,\" as one of my clients put it, i"
+title: "Side Notes #1: What Yu-Gi-Oh Taught Me About Leadership"
+description: "I had a recent realization: making people \"shine,\" as one of my clients put it, isn't actually that common. And I think I learned how to do it playing Yu-Gi-Oh in high school. So…"
 permalink: "side-notes-1-what-yu-gi-oh-taught-me-about-leadership"
 order: 27
 publishedAt: "2026-01-23T00:49:49.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/side-notes-1-what-yu-gi-oh-taught-me-about-leadership-cd13634fbde7 -->
 <!-- Published: 2026-01-23T00:49:49 -->
-# Side Notes #1: What Yu-Gi-Oh Taught Me About Leadership
+
 
 ### _A series of random thoughts and perceptions_
 
@@ -59,6 +59,11 @@ That's why I don't blame Fusion users. If you start with raw power, the optimal 
 <!-- Image Source: https://miro.medium.com/1*AavqJ7TKgKah0-3auOAM2g.png | Local: /medium-backup-blog/medium-assets/27/img-03.png -->
 ![Draw! Draw! Draw!](/medium-backup-blog/medium-assets/27/img-03.png)
 
+<!-- caption -->
+
+Draw! Draw! Draw!
+
+
 Coming back to leadership, coordination, and strategy... from my standpoint, it's not that hard. There were personal challenges, sure. But when it comes to using resources, it's usually obvious what needs to be played.
 
 What I noticed a few years ago, and again recently when I couldn't find the words to explain something to someone, is that the movements are so obvious it's painful to see. I ended up saying:
@@ -79,6 +84,11 @@ Yes. It happens.
 
 <!-- Image Source: https://miro.medium.com/1*QjpR4hg7oVhugNvXMA4JkQ.png | Local: /medium-backup-blog/medium-assets/27/img-04.png -->
 ![In ancient Egypt, they didn't have LinkedIn. They had rocks with text, and you used them to fight.](/medium-backup-blog/medium-assets/27/img-04.png)
+
+<!-- caption -->
+
+In ancient Egypt, they didn't have LinkedIn. They had rocks with text, and you used them to fight.
+
 
 When you spend enough time around people, you start to notice patterns. Most have a default way of operating, a predictable set of strengths, and habits that repeat a little too often.
  As you interact more, you discover additional skills, preferences, and above all, conditions under which they work best.
@@ -114,6 +124,11 @@ That's the style I like. It feels more realistic. Small, well-timed efforts, ali
 <!-- Image Source: https://miro.medium.com/1*CgGGNbwq8-FQe7VhZFoX0w.png | Local: /medium-backup-blog/medium-assets/27/img-06.png -->
 ![Discard one card and summon it! Also 5 stars!](/medium-backup-blog/medium-assets/27/img-06.png)
 
+<!-- caption -->
+
+Discard one card and summon it! Also 5 stars!
+
+
 As a bit of an overshare, I've always identified strongly with **Quickdraw Synchron**. Partly because my deck revolved around it, but also because it became my mental model for speed, level awareness, and timing.
 
 In that sense, I think of myself as a Tuner. Not as the main force, but as the element that helps things align. The role that enables larger outcomes by syncing well with others.
@@ -126,8 +141,13 @@ At my current level, that tuning ability can feel overpowered. But it only exist
 
 ## The Caveats
 
-<!-- Image Source: https://youtu.be/z8YgTLZIpdw?si=ocvGPrriiNgMuA_w&t=70 | Local: /medium-backup-blog/medium-assets/27/img-07.html -->
-![[Cuz a have a clear mind~](/medium-backup-blog/medium-assets/27/img-07.html)](https://miro.medium.com/1*RCg3iH0QBrF_4kUGOFcZFQ.png)
+<!-- Image Source: https://miro.medium.com/1*RCg3iH0QBrF_4kUGOFcZFQ.png | Local: /medium-backup-blog/medium-assets/27/img-07.png -->
+![Cuz a have a clear mind~](/medium-backup-blog/medium-assets/27/img-07.png)
+
+<!-- caption -->
+
+[Cuz a have a clear mind~](https://youtu.be/z8YgTLZIpdw?si=ocvGPrriiNgMuA_w&t=70)
+
 
 Because I tend to think clearly and quickly, there's an obvious trap for someone like me: over-relying on myself to start every combo. You either burn yourself out, or if you're managing people, you burn your Tuners.
 
@@ -143,8 +163,13 @@ To live a long life, some inner peace is required. Battles are fun, but some gam
 
 ## In Summary
 
-<!-- Image Source: https://www.youtube.com/watch?v=kj3WS1pT18k | Local: /medium-backup-blog/medium-assets/27/img-08.html -->
-![**[Limit Over Accel Synchro!](/medium-backup-blog/medium-assets/27/img-08.html)**](https://miro.medium.com/1*4-a1WPY8jxFPJ4_ZD_jLng.png)
+<!-- Image Source: https://miro.medium.com/1*4-a1WPY8jxFPJ4_ZD_jLng.png | Local: /medium-backup-blog/medium-assets/27/img-08.png -->
+![Limit Over Accel Synchro!](/medium-backup-blog/medium-assets/27/img-08.png)
+
+<!-- caption -->
+
+**[Limit Over Accel Synchro!](https://www.youtube.com/watch?v=kj3WS1pT18k)**
+
 
 Yusei is the best Yu-Gi-Oh protagonist, and his ending is a solid illustration of everything I'm talking about here. Yes, getting a real job.
 

@@ -1,6 +1,6 @@
 ---
-title: "Fixing N8N Docker Error The X-Forwarded-For Issue + Bonus"
-description: "Fixing N8N Docker Error: The X Forwarded For Issue + Bonus So you're running N8N locally in Docker, maybe conveniently for this post using Ngrok to expose it, and suddenly your log"
+title: "Fixing N8N Docker Error: The X-Forwarded-For Issue + Bonus"
+description: "So you're running N8N locally in Docker, maybe conveniently for this post using Ngrok to expose it, and suddenly your logs are full of scary errors about X-Forwarded-For headers…"
 permalink: "fixing-n8n-docker-error-the-x-forwarded-for-issue-bonus"
 order: 8
 publishedAt: "2025-11-18T02:00:06.000Z"
@@ -12,12 +12,17 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/fixing-n8n-docker-error-the-x-forwarded-for-issue-bonus-d6924694b09a -->
 <!-- Published: 2025-11-18T02:00:06 -->
-# Fixing N8N Docker Error: The X-Forwarded-For Issue + Bonus
+
 
 So you're running N8N locally in Docker, maybe conveniently for this post using Ngrok to expose it, and suddenly your logs are full of scary errors about `X-Forwarded-For` headers and trust proxies. Yeah, I ran into this too.
 
 <!-- Image Source: https://miro.medium.com/1*jsiW-GEKJ-MI5RjOGcAigQ.png | Local: /medium-backup-blog/medium-assets/08/img-01.png -->
-![**The tide is high, but I'm holdin' on**](/medium-backup-blog/medium-assets/08/img-01.png)
+![The tide is high, but I'm holdin' on](/medium-backup-blog/medium-assets/08/img-01.png)
+
+<!-- caption -->
+
+**The tide is high, but I'm holdin' on**
+
 
 Let me show you how I fixed it.
 

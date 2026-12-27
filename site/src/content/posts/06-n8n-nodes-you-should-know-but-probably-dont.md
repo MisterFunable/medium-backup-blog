@@ -1,6 +1,6 @@
 ---
-title: "N8N Nodes You Should Know (But Probably Don’t)"
-description: "N8N Nodes You Should Know (But Probably Don't) Everyone talks about AI agents and the amazing workflows that you can automate with N8N, which is cool. I get it. But can we talk abo"
+title: "N8N Nodes You Should Know (But Probably Don't)"
+description: "Everyone talks about AI agents and the amazing workflows that you can automate with N8N, which is cool. I get it. But can we talk about the basics for a second? I had a couple of…"
 permalink: "n8n-nodes-you-should-know-but-probably-dont"
 order: 6
 publishedAt: "2025-11-16T00:17:55.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/n8n-nodes-you-should-know-but-probably-dont-06d61b77c457 -->
 <!-- Published: 2025-11-16T00:17:55 -->
-# N8N Nodes You Should Know (But Probably Don't)
+
 
 Everyone talks about AI agents and the amazing workflows that you can automate with N8N, which is cool. I get it. But can we talk about the basics for a second?
 

@@ -1,6 +1,6 @@
 ---
 title: "Setting Up a Local Meshtastic Message Forwarder"
-description: "Setting Up a Local Meshtastic Message Forwarder After getting my Meshtastic devices running, I wanted to do more than just send messages through the app. The goal: set up a local f"
+description: "After getting my Meshtastic devices running, I wanted to do more than just send messages through the app. The goal: set up a local forwarder that listens to a secondary channel…"
 permalink: "setting-up-a-local-meshtastic-message-forwarder"
 order: 5
 publishedAt: "2025-11-14T19:07:25.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/setting-up-a-local-meshtastic-message-forwarder-c527bca2eb0e -->
 <!-- Published: 2025-11-14T19:07:25 -->
-# Setting Up a Local Meshtastic Message Forwarder
+
 
 <!-- Image Source: https://miro.medium.com/1*wgq0vrSKYdKAtURprU7YJA.png | Local: /medium-backup-blog/medium-assets/05/img-01.png -->
 ![](/medium-backup-blog/medium-assets/05/img-01.png)

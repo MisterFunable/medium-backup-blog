@@ -1,10 +1,10 @@
 ---
-title: "From Zero — YouTube Lessons Part 0"
-description: "From Zero YouTube Lessons Part 0 Moving On and Starting Over My channel got removed, and I don't want this to be the \"I peaked in high school\" kind of post. I want to learn and"
+title: "From Zero - YouTube Lessons Part 0"
+description: "My channel got removed, and I don't want this to be the \"I peaked in high school\" kind of post. I want to learn and reflect on everything that has happened. Yes, the views, the…"
 permalink: "from-zero-youtube-lessons-part-0"
 order: 22
 publishedAt: "2026-01-03T14:56:44.000Z"
-readingTime: 4
+readingTime: 3
 heroImage: "/medium-backup-blog/medium-assets/22/img-01.png"
 sourceUrl: "https://funable.medium.com/from-zero-youtube-lessons-part-0-822bb8a9c883"
 
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/from-zero-youtube-lessons-part-0-822bb8a9c883 -->
 <!-- Published: 2026-01-03T14:56:44 -->
-# From Zero - YouTube Lessons Part 0
+
 
 ### Moving On and Starting Over
 

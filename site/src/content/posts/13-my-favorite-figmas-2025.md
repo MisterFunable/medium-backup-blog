@@ -1,6 +1,6 @@
 ---
-title: "My Favorite Figmas — 2025"
-description: "My Favorite Figmas 2025 With over 160+ Figmas, of course I have some favorites. I meant to do a video about this, but if I don't... at least I have this post! You can tell a"
+title: "My Favorite Figmas - 2025"
+description: "With over 160+ Figmas, of course I have some favorites. I meant to do a video about this, but if I don't... at least I have this post! You can tell a lot about me based on my…"
 permalink: "my-favorite-figmas-2025"
 order: 13
 publishedAt: "2025-11-26T22:16:54.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/my-favorite-figmas-2025-a4dd70db6be4 -->
 <!-- Published: 2025-11-26T22:16:54 -->
-# My Favorite Figmas - 2025
+
 
 With over 160+ Figmas, of course I have some favorites. I meant to do a video about this, but if I don't... at least I have this post!
 

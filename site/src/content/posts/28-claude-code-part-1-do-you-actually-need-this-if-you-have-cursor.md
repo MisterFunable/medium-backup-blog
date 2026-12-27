@@ -1,6 +1,6 @@
 ---
-title: "Claude Code (Part 1) Do You Actually Need This If You Have Cursor"
-description: "Claude Code (Part 1): Do You Actually Need This If You Have Cursor? What It Is, How It Fits Next to Cursor, and How to Track Usage Cursor is great inside the editor. Claude Code is"
+title: "Claude Code (Part 1): Do You Actually Need This If You Have Cursor?"
+description: "Cursor is great inside the editor. Claude Code is that same vibe, but in your terminal, and it can spin up parallel subagents to knock out tasks for you. This post is Part 1…"
 permalink: "claude-code-part-1-do-you-actually-need-this-if-you-have-cursor"
 order: 28
 publishedAt: "2026-01-23T21:57:00.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/claude-code-part-1-do-you-actually-need-this-if-you-have-cursor-30b902668de4 -->
 <!-- Published: 2026-01-23T21:57:00 -->
-# Claude Code (Part 1): Do You Actually Need This If You Have Cursor?
+
 
 ### What It Is, How It Fits Next to Cursor, and How to Track Usage
 

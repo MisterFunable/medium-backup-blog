@@ -1,6 +1,6 @@
 ---
-title: "How to Design Your Medium Profile"
-description: "How to Customize Your Medium Profile Back when I made my main account, Medium profiles were pretty barebones, so I never bothered customizing it. But with this one (where I can wri"
+title: "How to Customize Your Medium Profile"
+description: "Back when I made my main account, Medium profiles were pretty barebones, so I never bothered customizing it. But with this one (where I can write more freely), I decided to do a…"
 permalink: "how-to-design-your-medium-profile"
 order: 19
 publishedAt: "2025-12-29T22:36:42.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/how-to-design-your-medium-profile-47d93edd7e9d -->
 <!-- Published: 2025-12-29T22:36:42 -->
-# How to Customize Your Medium Profile
+
 
 Back when I made my main account, Medium profiles were pretty barebones, so I never bothered customizing it.
 
@@ -25,6 +25,11 @@ To make it look more like this:
 
 <!-- Image Source: https://miro.medium.com/1*R6L3EvwfG-9Vhy-JZyTioA.png | Local: /medium-backup-blog/medium-assets/19/img-02.png -->
 ![I should readjust the colors, but that's for another occasion.](/medium-backup-blog/medium-assets/19/img-02.png)
+
+<!-- caption -->
+
+I should readjust the colors, but that's for another occasion.
+
 
 And less like that:
 
@@ -53,6 +58,11 @@ I already made one for YouTube, but if you don't have one, maybe a Subreddit lik
 
 <!-- Image Source: https://miro.medium.com/1*usvipCt0Opzx1-rI8FAdZw.jpeg | Local: /medium-backup-blog/medium-assets/19/img-04.jpg -->
 ![At least I'm honest.](/medium-backup-blog/medium-assets/19/img-04.jpg)
+
+<!-- caption -->
+
+At least I'm honest.
+
 
 It was painful generating an art line like that... I'd love to write a post about it, but until I heal from that experience, I won't.
 

@@ -1,6 +1,6 @@
 ---
-title: "Part 3— Designing a MascotLogo A Fresh Start"
-description: "Part 3— Designing a Mascot/Logo: A Fresh Start Part 2 will be delayed because I had to make this, and it's way faster to do it right away. In this post I go through the \"creative"
+title: "Part 3— Designing a Mascot/Logo: A Fresh Start"
+description: "Part 2 will be delayed because I had to make this, and it's way faster to do it right away. In this post I go through the \"creative process\" which is prompting until I realize…"
 permalink: "part-3-designing-a-mascotlogo-a-fresh-start"
 order: 24
 publishedAt: "2026-01-05T20:15:20.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/part-3-designing-a-mascot-logo-a-fresh-start-45f17906c0d2 -->
 <!-- Published: 2026-01-05T20:15:20 -->
-# Part 3— Designing a Mascot/Logo: A Fresh Start
+
 
 Part 2 will be delayed because I had to make this, and it's way faster to do it right away.
 
@@ -82,7 +82,12 @@ In my mind I wanted something akin to shapes, simplified, that also had the X. S
 ![](/medium-backup-blog/medium-assets/24/img-09.jpg)
 
 <!-- Image Source: https://miro.medium.com/1*HHWRvBxOMnRjD69LOkbOcA.jpeg | Local: /medium-backup-blog/medium-assets/24/img-10.jpg -->
-![**Prompt Summary**: I don't know what I want, give me something more simple, now more defined shapes without giving it away, now focused on the character.](/medium-backup-blog/medium-assets/24/img-10.jpg)
+![Prompt Summary: I don't know what I want, give me something more simple, now more defined shapes without giving it away, now focused on the character.](/medium-backup-blog/medium-assets/24/img-10.jpg)
+
+<!-- caption -->
+
+**Prompt Summary**: I don't know what I want, give me something more simple, now more defined shapes without giving it away, now focused on the character.
+
 
 Don't know how it went to Gryffindor but well. Back to the balloon I guess.
 
@@ -109,6 +114,11 @@ That didn't work as expected, so I passed the base logo and requested to have it
 <!-- Image Source: https://miro.medium.com/1*HwAeLYdyLQiH4uP1V7g6EQ.jpeg | Local: /medium-backup-blog/medium-assets/24/img-14.jpg -->
 ![Bright colors, and a cross for the ballon](/medium-backup-blog/medium-assets/24/img-14.jpg)
 
+<!-- caption -->
+
+Bright colors, and a cross for the ballon
+
+
 > **Prompt**: maybe try a more catchy good combination of colors but I like where it's going, also, maybe make the X follow the contour of the balloon.
 
 <!-- Image Source: https://miro.medium.com/1*FSaFwepbsljnx58E0KsjXA.jpeg | Local: /medium-backup-blog/medium-assets/24/img-15.jpg -->
@@ -118,7 +128,12 @@ That didn't work as expected, so I passed the base logo and requested to have it
 ![](/medium-backup-blog/medium-assets/24/img-16.jpg)
 
 <!-- Image Source: https://miro.medium.com/1*ywPuOZuMBNxKkE2YZ80EmA.jpeg | Local: /medium-backup-blog/medium-assets/24/img-17.jpg -->
-![**Note to self**: it can get cursed with the monkey paw AI.](/medium-backup-blog/medium-assets/24/img-17.jpg)
+![Note to self: it can get cursed with the monkey paw AI.](/medium-backup-blog/medium-assets/24/img-17.jpg)
+
+<!-- caption -->
+
+**Note to self**: it can get cursed with the monkey paw AI.
+
 
 Yes, the prompt "make the cross part of the balloon" backfired horribly.
 
@@ -149,6 +164,11 @@ So an X looks fine as eyes, so two may work, then let's try it.
 <!-- Image Source: https://miro.medium.com/1*4nQr5VLnV5zbtZ3U47Uagw.jpeg | Local: /medium-backup-blog/medium-assets/24/img-21.jpg -->
 ![Edited with canva the borders of the X eyes to make it look more cute.](/medium-backup-blog/medium-assets/24/img-21.jpg)
 
+<!-- caption -->
+
+Edited with canva the borders of the X eyes to make it look more cute.
+
+
 > **Prompt**: make the X the same color of the tie and add the rest of the suit on the circle (the black part).
 
 > **Prompt**: keep the suit red
@@ -175,6 +195,11 @@ I tried other iterations since I was happy but not conformed with the results...
 <!-- Image Source: https://miro.medium.com/1*4PlwJpPw1oKuVKpA9N9bDg.jpeg | Local: /medium-backup-blog/medium-assets/24/img-23.jpg -->
 ![Something seemed off...](/medium-backup-blog/medium-assets/24/img-23.jpg)
 
+<!-- caption -->
+
+Something seemed off...
+
+
 Zoomed out and realized that it's a great logo if you aim for serial killer. After a while it reminded me of the Red John smiley face.
 
 ---
@@ -192,6 +217,11 @@ Zoomed out and realized that it's a great logo if you aim for serial killer. Aft
 <!-- Image Source: https://miro.medium.com/1*hrktnXOTXp9AyiDaUfQNcw.png | Local: /medium-backup-blog/medium-assets/24/img-28.png -->
 ![Finally, this makes more sense.](/medium-backup-blog/medium-assets/24/img-28.png)
 
+<!-- caption -->
+
+Finally, this makes more sense.
+
+
 The blue makes sense, represents Chilean flag colors, so great job AI, and bad me because I didn't notice nor care until I saw it there.
 
 > **Prompt**: Please increase the size of the balloon person within the circle so it appears on top of the border.
@@ -205,6 +235,11 @@ The blue makes sense, represents Chilean flag colors, so great job AI, and bad m
 <!-- Image Source: https://miro.medium.com/1*-Ue0Cp4ev_Hq67BhQErJBg.jpeg | Local: /medium-backup-blog/medium-assets/24/img-31.jpg -->
 ![No idea why it went for yellow shirt and light cyan borders of the image. Changed the background to green.](/medium-backup-blog/medium-assets/24/img-31.jpg)
 
+<!-- caption -->
+
+No idea why it went for yellow shirt and light cyan borders of the image. Changed the background to green.
+
+
 ---
 
 ## Part 6: Vento Aureo
@@ -216,6 +251,11 @@ This had more to do with the borders. Since my last prompt asked to move the hea
 
 <!-- Image Source: https://miro.medium.com/1*__W6yB4LYtThhO-TtMwoEQ.jpeg | Local: /medium-backup-blog/medium-assets/24/img-33.jpg -->
 ![It doesn't bother me, It bothers me, it bothers me a lot.](/medium-backup-blog/medium-assets/24/img-33.jpg)
+
+<!-- caption -->
+
+It doesn't bother me, It bothers me, it bothers me a lot.
+
 
 The issue with the border colors was noticeable if you added it to pages that didn't allow you to adjust the position of the image. For those cases, you would see white/empty space.
 
@@ -269,6 +309,11 @@ It's been a while since I tried to generate something from a quick draft. Let's 
 
 <!-- Image Source: https://miro.medium.com/1*Yov6gIQIF8D2IYXWaR1cAg.jpeg | Local: /medium-backup-blog/medium-assets/24/img-36.jpg -->
 ![As always, my favorite crutch, technology, comes to my aid once again.](/medium-backup-blog/medium-assets/24/img-36.jpg)
+
+<!-- caption -->
+
+As always, my favorite crutch, technology, comes to my aid once again.
+
 
 Still too troublesome to make something consistent or exactly as I want without more than 20 minutes of effort.
 

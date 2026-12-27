@@ -1,6 +1,6 @@
 ---
 title: "Sony A6700 Updated Settings for Turntables with a Green Background"
-description: "Sony A6700 Updated Settings for Turntables with a Green Background A friend told me my footage looked green. And I was like: \"No way, it's pale. It's fine.\" Then I touched the Tint"
+description: "A friend told me my footage looked green. And I was like: \"No way, it's pale. It's fine.\" Then I touched the Tint slider just to test... and ho boy. It was green. Now I can't…"
 permalink: "sony-a6700-updated-settings-for-turntables-with-a-green-background"
 order: 17
 publishedAt: "2025-12-27T17:46:35.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/sony-a6700-updated-settings-for-turntables-with-a-green-background-657dcd66d160 -->
 <!-- Published: 2025-12-27T17:46:35 -->
-# Sony A6700 Updated Settings for Turntables with a Green Background
+
 
 A friend told me my footage looked green. And I was like: "No way, it's pale. It's fine." Then I touched the Tint slider _just to test_... and ho boy. It was green. Now I can't unsee it.
 
@@ -32,6 +32,11 @@ This post is the update for my **turntable videos with a green background**, and
 <!-- Image Source: https://miro.medium.com/1*d81ayCFBvElH5-jRmPuWrg.png | Local: /medium-backup-blog/medium-assets/17/img-02.png -->
 ![From normal settings to Tint +25](/medium-backup-blog/medium-assets/17/img-02.png)
 
+<!-- caption -->
+
+From normal settings to Tint +25
+
+
 When I pushed Tint from 0 to +25, it looked way more natural.
 
 - **From default to Tint +25**: _(add screenshot here)_
@@ -44,6 +49,11 @@ So the goal became: **reduce the green cast in-camera** so I'm not constantly co
 
 <!-- Image Source: https://miro.medium.com/1*WpWud0QakZTkTq_8F4koRw.png | Local: /medium-backup-blog/medium-assets/17/img-03.png -->
 ![From normal settings to Tint +25](/medium-backup-blog/medium-assets/17/img-03.png)
+
+<!-- caption -->
+
+From normal settings to Tint +25
+
 
 Looks way better and more natural. So let's talk about the camera settings to reduce the compensation.
 
@@ -159,8 +169,18 @@ Focus:
 <!-- Image Source: https://miro.medium.com/1*yqA9yWoEvJ-5CvC0OPttxw.png | Local: /medium-backup-blog/medium-assets/17/img-05.png -->
 ![RAW vs Capcut Edited](/medium-backup-blog/medium-assets/17/img-05.png)
 
+<!-- caption -->
+
+RAW vs Capcut Edited
+
+
 <!-- Image Source: https://miro.medium.com/1*zJ6e8Ypax-U3vw81dc1kkg.png | Local: /medium-backup-blog/medium-assets/17/img-06.png -->
 ![Reduced Brightness and added Tint +5](/medium-backup-blog/medium-assets/17/img-06.png)
+
+<!-- caption -->
+
+Reduced Brightness and added Tint +5
+
 
 ---
 

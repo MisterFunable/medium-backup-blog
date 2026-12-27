@@ -1,10 +1,9 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
-import SiteHeader from '../../components/SiteHeader.astro';
-import { getCollection } from 'astro:content';
-import { postsIndex } from '../../data/posts';
+import { getCollection, render } from 'astro:content';
 import { formatDate } from '../../utils/formatDate';
+import { newestFirst, postPath, searchPath, tagLabel } from '../../utils/posts';
 
 interface Props {
   entry: CollectionEntry<'posts'>;
@@ -20,44 +19,48 @@ export async function getStaticPaths() {
 
 const base = import.meta.env.BASE_URL;
 const { entry } = Astro.props as Props;
-const { Content, headings } = await entry.render();
-const { title, heroImage, publishedAt, readingTime, sourceUrl, tags } = entry.data;
+const { Content, headings } = await render(entry);
+const { title, description, heroImage, publishedAt, readingTime, sourceUrl, tags } = entry.data;
 
-const currentIndex = postsIndex.findIndex((p) => p.permalink === entry.data.permalink);
-const prevPost = currentIndex > 0 ? postsIndex[currentIndex - 1] : null;
-const nextPost = currentIndex < postsIndex.length - 1 ? postsIndex[currentIndex + 1] : null;
+const currentIndex = newestFirst.findIndex((p) => p.permalink === entry.data.permalink);
+const nextPost = newestFirst[currentIndex - 1];
+const prevPost = newestFirst[currentIndex + 1];
 ---
 
-<Layout title={`${title} — Mister Funable Field Notes`} ogImage={heroImage ?? undefined}>
-  <SiteHeader />
-  <article class="mx-auto max-w-4xl px-4 py-16 text-slate-200 lg:px-0">
-    <a class="text-sm text-lime-200 hover:text-white" href={base}>&larr; Back home</a>
+<Layout
+  title={`${title} — Mister Funable Field Notes`}
+  description={description}
+  ogImage={heroImage || undefined}
+  publishedAt={publishedAt}
+>
+  <main id="main-content" class="mx-auto max-w-4xl px-4 pb-16 pt-10 text-slate-200 lg:px-0">
+  <article>
+    <a class="text-sm text-lime-200 hover:text-white" href={base}>&larr; All posts</a>
     <header class="mt-6 space-y-4">
       <p class="text-xs font-semibold uppercase tracking-[0.4em] text-lime-200/80">
-        {formatDate(publishedAt)} &bull; {readingTime} min read
+        <time datetime={publishedAt}>{formatDate(publishedAt)}</time> &bull; {readingTime} min read
       </p>
-      <h1 class="text-4xl font-semibold text-white">{title}</h1>
+      <h1 class="text-3xl font-semibold leading-tight text-white sm:text-4xl">{title}</h1>
       <div class="flex flex-wrap gap-4 text-sm text-slate-400">
         <a class="underline-offset-4 hover:underline" href={sourceUrl} target="_blank" rel="noreferrer">
           View original on Medium
         </a>
       </div>
       {tags.length > 0 && (
-        <div class="flex flex-wrap gap-2">
+        <ul class="flex flex-wrap gap-2" aria-label="Tags">
           {tags.map((tag) => (
-            <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-400">{tag}</span>
+            <li>
+              <a class="inline-block rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-slate-300 hover:border-lime-200/60 hover:text-white" href={searchPath(tagLabel(tag))}>
+                {tagLabel(tag)}
+              </a>
+            </li>
           ))}
-        </div>
+        </ul>
       )}
     </header>
-    {heroImage && (
-      <div class="mt-8 overflow-hidden rounded-3xl">
-        <img src={heroImage} alt={title} class="h-full w-full object-cover" loading="eager" />
-      </div>
-    )}
     {headings.length > 2 && (
-      <aside class="mt-10 rounded-2xl border border-white/10 bg-white/5 p-6 text-sm text-slate-300">
-        <p class="text-xs font-semibold uppercase tracking-[0.4em] text-lime-200/80">On this page</p>
+      <details class="mt-10 rounded-2xl border border-white/10 bg-white/5 p-6 text-sm text-slate-300">
+        <summary class="cursor-pointer text-xs font-semibold uppercase tracking-[0.4em] text-lime-200/80">On this page</summary>
         <ul class="mt-4 space-y-2">
           {headings.map((heading) => {
             const indentClass = heading.depth > 2 ? 'ml-4' : '';
@@ -70,29 +73,30 @@ const nextPost = currentIndex < postsIndex.length - 1 ? postsIndex[currentIndex 
             );
           })}
         </ul>
-      </aside>
+      </details>
     )}
     <div class="richtext mt-10">
       <Content />
     </div>
   </article>
 
-  <nav class="mx-auto flex max-w-4xl items-stretch border-t border-white/10 px-4 py-8 lg:px-0">
+  <nav aria-label="More posts" class="mt-12 flex items-stretch gap-6 border-t border-white/10 pt-8">
     <div class="flex-1">
       {prevPost && (
-        <a href={`${base}posts/${prevPost.permalink}`} class="group block text-sm">
-          <span class="text-xs uppercase tracking-widest text-slate-500 group-hover:text-lime-200">&larr; Previous</span>
+        <a href={postPath(prevPost)} class="group block text-sm">
+          <span class="text-xs uppercase tracking-widest text-slate-400 group-hover:text-lime-200">&larr; Previous</span>
           <p class="mt-1 font-semibold text-slate-300 group-hover:text-white">{prevPost.title}</p>
         </a>
       )}
     </div>
     <div class="flex-1 text-right">
       {nextPost && (
-        <a href={`${base}posts/${nextPost.permalink}`} class="group block text-sm">
-          <span class="text-xs uppercase tracking-widest text-slate-500 group-hover:text-lime-200">Next &rarr;</span>
+        <a href={postPath(nextPost)} class="group block text-sm">
+          <span class="text-xs uppercase tracking-widest text-slate-400 group-hover:text-lime-200">Next &rarr;</span>
           <p class="mt-1 font-semibold text-slate-300 group-hover:text-white">{nextPost.title}</p>
         </a>
       )}
     </div>
   </nav>
+  </main>
 </Layout>

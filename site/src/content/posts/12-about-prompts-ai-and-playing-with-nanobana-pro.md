@@ -1,6 +1,6 @@
 ---
 title: "About Prompts, AI and Playing with Nanobana Pro"
-description: "About Prompts, AI and Playing with Nanobana Pro I was writing about the design progression of the character I use to represent my stuff, but I found it more interesting to actually"
+description: "I was writing about the design progression of the character I use to represent my stuff, but I found it more interesting to actually demonstrate my take on AI instead of just…"
 permalink: "about-prompts-ai-and-playing-with-nanobana-pro"
 order: 12
 publishedAt: "2025-11-21T22:02:16.000Z"
@@ -12,12 +12,17 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/about-prompts-ai-and-playing-with-nanobana-pro-3737479e6f53 -->
 <!-- Published: 2025-11-21T22:02:16 -->
-# About Prompts, AI and Playing with Nanobana Pro
+
 
 I was writing about the design progression of the character I use to represent my stuff, but I found it more interesting to actually demonstrate my take on AI instead of just stating it. So hear me out!
 
 <!-- Image Source: https://miro.medium.com/1*9HrU_bIguhmGnSqLtt1p0Q.png | Local: /medium-backup-blog/medium-assets/35/img-01.png -->
 ![For background and better quality, definitely Nano banana Pro it's worth it, other wise use the normal for faster responses.](/medium-backup-blog/medium-assets/35/img-01.png)
+
+<!-- caption -->
+
+For background and better quality, definitely Nano banana Pro it's worth it, other wise use the normal for faster responses.
+
 
 ## AI Image Generation is Gacha Game
 
@@ -43,6 +48,11 @@ Let's do this with low effort and see how it goes. I attached the following imag
 <!-- Image Source: https://miro.medium.com/1*W0QMK7WN1LV-qU6qN7dIKQ.png | Local: /medium-backup-blog/medium-assets/35/img-03.png -->
 ![That'll do!](/medium-backup-blog/medium-assets/35/img-03.png)
 
+<!-- caption -->
+
+That'll do!
+
+
 > I want to make a banner for characters as if it were in a gacha game, so make a few iterations of the characters with fantasy clothes and advertisements to try.
 
 <!-- Image Source: https://miro.medium.com/1*r22p-n-FRjcLvopR6MD2Hw.jpeg | Local: /medium-backup-blog/medium-assets/35/img-04.jpg -->
@@ -59,6 +69,11 @@ Let's do this with low effort and see how it goes. I attached the following imag
 <!-- Image Source: https://miro.medium.com/1*xWcUZLe7EH7d7-rpTV13Wg.jpeg | Local: /medium-backup-blog/medium-assets/35/img-05.jpg -->
 ![Positive affirmation](/medium-backup-blog/medium-assets/35/img-05.jpg)
 
+<!-- caption -->
+
+Positive affirmation
+
+
 Applied the missing changes, so all good there.
 
 > Give all of them a bikini armor
@@ -66,20 +81,40 @@ Applied the missing changes, so all good there.
 <!-- Image Source: https://miro.medium.com/1*7UctUAkNeqgQkTbC2PXz6Q.png | Local: /medium-backup-blog/medium-assets/35/img-06.png -->
 ![I saw the other day Bikini Warriors (anime), eh it was alright.](/medium-backup-blog/medium-assets/35/img-06.png)
 
+<!-- caption -->
+
+I saw the other day Bikini Warriors (anime), eh it was alright.
+
+
 > You didn't change the mage on the left, still holds her wand. Please also include different sizes and ages.
 
 <!-- Image Source: https://miro.medium.com/1*L6mg-D2yOvBWKh5pMVnoPQ.jpeg | Local: /medium-backup-blog/medium-assets/35/img-07.jpg -->
 ![Uh almost!](/medium-backup-blog/medium-assets/35/img-07.jpg)
+
+<!-- caption -->
+
+Uh almost!
+
 
 > You didn't change the mage on the left, still holds her wand. Please also include different sizes and ages
 
 <!-- Image Source: https://miro.medium.com/1*dh3POKkSLQwOvtzf4c-Ppg.jpeg | Local: /medium-backup-blog/medium-assets/35/img-08.jpg -->
 ![Now, this is a gacha](/medium-backup-blog/medium-assets/35/img-08.jpg)
 
+<!-- caption -->
+
+Now, this is a gacha
+
+
 > Now make one with wedding dresses and different races
 
 <!-- Image Source: https://miro.medium.com/1*Bz01W68kbze0k6agH7amEw.jpeg | Local: /medium-backup-blog/medium-assets/35/img-09.jpg -->
 ![I think this is a kinda different game](/medium-backup-blog/medium-assets/35/img-09.jpg)
+
+<!-- caption -->
+
+I think this is a kinda different game
+
 
 Branched out from the last good result
 
@@ -88,20 +123,40 @@ Branched out from the last good result
 <!-- Image Source: https://miro.medium.com/1*iumXdqKajP77Sw4PZF5Z5w.jpeg | Local: /medium-backup-blog/medium-assets/35/img-10.jpg -->
 ![Okay, not complaining but it should be better](/medium-backup-blog/medium-assets/35/img-10.jpg)
 
+<!-- caption -->
+
+Okay, not complaining but it should be better
+
+
 > Change the races to Dragonborn, Dwarf, Tiefling and make the banner about wedding dresses.
 
 <!-- Image Source: https://miro.medium.com/1*9J5KYkXPL7MigjJBQugadw.jpeg | Local: /medium-backup-blog/medium-assets/35/img-11.jpg -->
 ![I'm no longer sure what I'm doing with my life or how to feel about this.](/medium-backup-blog/medium-assets/35/img-11.jpg)
+
+<!-- caption -->
+
+I'm no longer sure what I'm doing with my life or how to feel about this.
+
 
 > Now make me a screen where the character summoned is just a human peasant version of the girl, 1 star out of five, show me the disappointment and make sure to make it look like the source image but fantasy-like.
 
 <!-- Image Source: https://miro.medium.com/1*YinNK_H0zInZ13yNZuHTLw.jpeg | Local: /medium-backup-blog/medium-assets/35/img-12.jpg -->
 ![Ugh no](/medium-backup-blog/medium-assets/35/img-12.jpg)
 
+<!-- caption -->
+
+Ugh no
+
+
 Let's try again (rerun prompt)
 
 <!-- Image Source: https://miro.medium.com/1*mVvxVSmj1Z4ySa6HhW7E-Q.jpeg | Local: /medium-backup-blog/medium-assets/35/img-13.jpg -->
 ![That's more like it.](/medium-backup-blog/medium-assets/35/img-13.jpg)
+
+<!-- caption -->
+
+That's more like it.
+
 
 Not the same screen size, but works great!
 

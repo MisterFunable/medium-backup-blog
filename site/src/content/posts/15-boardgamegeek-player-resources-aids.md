@@ -1,6 +1,6 @@
 ---
-title: "BoardGameGeek Player Resources Aids"
-description: "BoardGameGeek Player Resources / Aids I used to think BoardGameGeek (BGG) was basically: forums, deals, and a place to track your collection. Which is true. But it's also a big vau"
+title: "BoardGameGeek Player Resources / Aids"
+description: "I used to think BoardGameGeek (BGG) was basically: forums, deals, and a place to track your collection. Which is true. But it's also a big vault of community-made stuff…"
 permalink: "boardgamegeek-player-resources-aids"
 order: 15
 publishedAt: "2025-12-21T18:43:52.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/boardgamegeek-player-resources-aids-b0a37d238455 -->
 <!-- Published: 2025-12-21T18:43:52 -->
-# BoardGameGeek Player Resources / Aids
+
 
 I used to think [BoardGameGeek (BGG)](https://boardgamegeek.com/) was basically: forums, deals, and a place to track your collection. Which is true. But it's also a big vault of community-made stuff: quick-reference sheets, custom rules, campaign trackers, print-and-play extras, and "this fixes the game" variants.
 

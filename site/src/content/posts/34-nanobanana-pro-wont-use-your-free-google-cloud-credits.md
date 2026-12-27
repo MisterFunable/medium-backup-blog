@@ -1,6 +1,6 @@
 ---
 title: "Nanobanana Pro won't use your free Google Cloud credits"
-description: "Nanobanana Pro won't use your free Google Cloud credits It was good while it lasted. With Banana 2 Lite So this apparently happened back in March 2026… and I completely slept throu"
+description: "With Banana 2 Lite So this apparently happened back in March 2026… and I completely slept through the whole thing. If you are trying to use Banana Pro, you will notice that even…"
 permalink: "nanobanana-pro-wont-use-your-free-google-cloud-credits"
 order: 34
 publishedAt: "2026-08-21T04:01:01.000Z"
@@ -18,7 +18,7 @@ tags:
 <!-- Source: https://funable.medium.com/nanobanana-pro-wont-use-your-free-google-cloud-credits-67a60c1b9bba -->
 <!-- Published: 2026-08-21T04:01:01 -->
 <!-- Tags: google-ai-studio, nano-banana-pro, google-ai, ai, nano-banana -->
-# Nanobanana Pro won't use your free Google Cloud credits
+
 
 #### It was good while it lasted.
 

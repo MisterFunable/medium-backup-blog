@@ -1,6 +1,6 @@
 ---
 title: "Uploading Instagram Videos to YouTube with n8n"
-description: "Uploading Instagram Videos to YouTube with n8n After the Instagram to Twitter workflow, this one was kind of inevitable. Most of my latest content goes to Instagram first since I c"
+description: "After the Instagram to Twitter workflow, this one was kind of inevitable. Most of my latest content goes to Instagram first since I can adjust the colors more precisely on the…"
 permalink: "uploading-instagram-videos-to-youtube-with-n8n"
 order: 26
 publishedAt: "2026-01-17T14:48:09.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/uploading-instagram-videos-to-youtube-with-n8n-6df5ad3c2523 -->
 <!-- Published: 2026-01-17T14:48:09 -->
-# Uploading Instagram Videos to YouTube with n8n
+
 
 After the Instagram to Twitter workflow, this one was kind of inevitable. Most of my latest content goes to Instagram first since I can adjust the colors more precisely on the phone. Then through n8n... why not automate the upload?
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Publish Your n8n Template"
-description: "How to Publish Your n8n Template I submitted a template a few months ago (Auto Translate YouTube Video Content with Google Gemini AI) and I'm currently doing the process again for "
+description: "I submitted a template a few months ago (Auto-Translate YouTube Video Content with Google Gemini AI) and I'm currently doing the process again for the Share Instagram posts to X…"
 permalink: "how-to-publish-your-n8n-template"
 order: 11
 publishedAt: "2025-11-21T03:18:40.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/how-to-publish-your-n8n-template-375832d8efd7 -->
 <!-- Published: 2025-11-21T03:18:40 -->
-# How to Publish Your n8n Template
+
 
 I submitted a template a few months ago ([Auto-Translate YouTube Video Content with Google Gemini AI](https://n8n.io/workflows/9543-auto-translate-youtube-video-content-with-google-gemini-ai/)) and I'm currently doing the process again for the Share Instagram posts to X workflow. So it's a good time to write about how to share templates on n8n.
 
@@ -39,6 +39,11 @@ Hurray! Let's move on.
 
 <!-- Image Source: https://miro.medium.com/1*MI8c0ZG2sIyH4GqIwYlsOQ.png | Local: /medium-backup-blog/medium-assets/11/img-02.png -->
 ![I need to rework the Instagram title](/medium-backup-blog/medium-assets/11/img-02.png)
+
+<!-- caption -->
+
+I need to rework the Instagram title
+
 
 Click **Share new template** in the Creator Portal and you will see the following:
 
@@ -80,10 +85,20 @@ For the template code, in your workflow screen you can either export it as JSON 
 <!-- Image Source: https://miro.medium.com/1*tJx8LQf-Nxt93rGnxMj0fg.png | Local: /medium-backup-blog/medium-assets/11/img-06.png -->
 ![cmd + a & cmd + c](/medium-backup-blog/medium-assets/11/img-06.png)
 
+<!-- caption -->
+
+cmd + a & cmd + c
+
+
 Paste it in the Template Code section, you will see a looong JSON, then you are good to go.
 
 <!-- Image Source: https://miro.medium.com/1*CO2cgvveovIVLChT6HISOw.png | Local: /medium-backup-blog/medium-assets/11/img-07.png -->
 ![The button will light up once all fields are filled](/medium-backup-blog/medium-assets/11/img-07.png)
+
+<!-- caption -->
+
+The button will light up once all fields are filled
+
 
 Paid option is only available once you have submitted 3 templates. But in most cases it will be free.
 

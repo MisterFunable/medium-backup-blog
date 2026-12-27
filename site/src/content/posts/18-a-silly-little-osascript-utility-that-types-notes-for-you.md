@@ -1,6 +1,6 @@
 ---
 title: "A Silly Little osascript Utility That Types Notes For You"
-description: "A Silly Little osascript Utility That Types Notes For You I went down a rabbit hole the other day: \"How do people make a tiny local bot that can interact with a single chat app win"
+description: "I went down a rabbit hole the other day: \"How do people make a tiny local bot that can interact with a single chat app window, without building a whole app?\" Not for anything…"
 permalink: "a-silly-little-osascript-utility-that-types-notes-for-you"
 order: 18
 publishedAt: "2025-12-29T14:11:37.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://funable.medium.com/a-silly-little-osascript-utility-that-types-notes-for-you-dc5948a523d2 -->
 <!-- Published: 2025-12-29T14:11:37 -->
-# A Silly Little `osascript` Utility That Types Notes For You
+
 
 I went down a rabbit hole the other day: "How do people make a tiny local bot that can interact with a single chat app window, without building a whole app?"
 

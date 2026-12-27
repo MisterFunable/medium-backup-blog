@@ -1,6 +1,6 @@
 ---
-title: "Sekilist An Index for Adult Dolls"
-description: "Sekilist: An Index for Adult Dolls With more than 200 companies, the sky’s the limit. TL;DR : check the Sekilist page to find your dream doll and start exploring! Last year, I bega"
+title: "Sekilist: An Index for Adult Dolls"
+description: "TL;DR: check the Sekilist page to find your dream doll and start exploring! Last year, I began researching 1/1 scale dolls with the intention of buying one. I was genuinely…"
 permalink: "sekilist-an-index-for-adult-dolls"
 order: 33
 publishedAt: "2026-08-10T06:01:01.000Z"
@@ -18,7 +18,7 @@ tags:
 <!-- Source: https://funable.medium.com/sekilist-an-index-for-adult-dolls-15ee45261566 -->
 <!-- Published: 2026-08-10T06:01:01 -->
 <!-- Tags: realistic-sex-dolls, adult-doll, sexuality, adult-toys, sex-toys -->
-# Sekilist: An Index for Adult Dolls
+
 
 #### With more than 200 companies, the sky’s the limit.
 

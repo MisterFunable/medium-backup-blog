@@ -1,6 +1,6 @@
 ---
 title: "Backing Up My Medium Posts"
-description: "Backing Up My Medium Posts Because I Don't Trust Platforms Anymore Shout out to YouTube, for teaching me that platforms can just... decide things. TL;DR : code here. I've been writ"
+description: "Shout out to YouTube, for teaching me that platforms can just... decide things. TL;DR: code here. I've been writing on Medium for a while now, and while I like the editor and the…"
 permalink: "backing-up-my-medium-posts"
 order: 29
 publishedAt: "2026-02-15T19:45:04.000Z"
@@ -15,7 +15,7 @@ tags:
 <!-- Source: https://funable.medium.com/backing-up-my-medium-posts-4fa884d9c138 -->
 <!-- Published: 2026-02-15T19:45:04 -->
 <!-- Tags: medium-api, medium-backup -->
-# Backing Up My Medium Posts
+
 
 ### Because I Don't Trust Platforms Anymore
 
@@ -50,8 +50,13 @@ I wanted an alternative that's accessible and automatic.
 
 ## The Solution: Medium API (RapidAPI) + Astro
 
-<!-- Image Source: https://misterfunable.github.io/medium-backup-blog/ | Local: /medium-backup-blog/medium-assets/29/img-02.html -->
-![[Blog Link](/medium-backup-blog/medium-assets/29/img-02.html)](https://miro.medium.com/1*2qkwnkoBaQRo9-Wy98Y5vg.png)
+<!-- Image Source: https://miro.medium.com/1*2qkwnkoBaQRo9-Wy98Y5vg.png | Local: /medium-backup-blog/medium-assets/29/img-03.png -->
+![Blog Link](/medium-backup-blog/medium-assets/29/img-03.png)
+
+<!-- caption -->
+
+[Blog Link](https://misterfunable.github.io/medium-backup-blog/)
+
 
 Here's the flow:
 

@@ -1,6 +1,6 @@
 ---
 title: "Sony A6700 Settings for Unboxing and Figure Videos"
-description: "Sony A6700 Settings for Unboxing and Figure Videos I do unboxing videos and music videos of collectibles for fun. Nothing fancy, but I try to get as close as possible in quality to"
+description: "I do unboxing videos and music videos of collectibles for fun. Nothing fancy, but I try to get as close as possible in quality to share them the way I see things. Getting the…"
 permalink: "sony-a6700-settings-for-unboxing-and-figure-videos"
 order: 7
 publishedAt: "2025-11-17T01:53:09.000Z"
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/sony-a6700-settings-for-unboxing-and-figure-videos-4ca3ddd4ecac -->
 <!-- Published: 2025-11-17T01:53:09 -->
-# Sony A6700 Settings for Unboxing and Figure Videos
+
 
 I do unboxing videos and music videos of collectibles for fun. Nothing fancy, but I try to get as close as possible in quality to share them the way I see things.
 

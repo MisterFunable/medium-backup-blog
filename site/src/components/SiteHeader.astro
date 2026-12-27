@@ -1,34 +1,31 @@
 ---
-const navItems = [
-  { href: '#hero', label: 'Overview' },
-  { href: '#posts', label: 'All Posts' },
-];
 const base = import.meta.env.BASE_URL;
+const link =
+  'inline-flex min-h-11 items-center rounded-full px-3 text-sm font-medium text-slate-300 transition hover:bg-white/10 hover:text-white';
 ---
 
 <header class="sticky top-0 z-50 border-b border-white/10 bg-ink/80 backdrop-blur-lg">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 lg:px-6">
-    <a class="flex items-center gap-3 text-lg font-semibold text-white" href={base}>
-      <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-lime-300 to-emerald-500 text-ink">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-2 lg:px-6">
+    <a class="flex min-h-11 items-center gap-3 font-semibold text-white sm:text-lg" href={base}>
+      <span
+        aria-hidden="true"
+        class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-lime-300 to-emerald-500 text-sm text-ink"
+      >
         MF
       </span>
-      Mister Funable Field Notes
+      <span>Mister Funable<span class="hidden sm:inline"> Field Notes</span></span>
     </a>
-    <nav class="hidden items-center gap-6 lg:flex">
-      {navItems.map((item) => (
-        <a class="nav-link" href={item.href}>
-          {item.label}
-        </a>
-      ))}
+    <nav aria-label="Main" class="-mr-3 flex items-center">
+      <a class={link} href={`${base}#posts`}>Posts</a>
+      <a class={link} href={`${base}#search`}>Search</a>
+      <a
+        class={`${link} max-sm:hidden`}
+        href="https://github.com/MisterFunable/medium-backup-blog"
+        target="_blank"
+        rel="noreferrer"
+      >
+        GitHub
+      </a>
     </nav>
-    <a
-      class="hidden rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/20 lg:inline-flex"
-      href="https://github.com/MisterFunable/blog"
-      target="_blank"
-      rel="noreferrer"
-    >
-      GitHub
-    </a>
   </div>
 </header>
-

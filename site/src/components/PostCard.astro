@@ -1,85 +1,49 @@
 ---
 import type { PostSummary } from '../data/posts';
 import { formatDate } from '../utils/formatDate';
+import { imageInfo, postPath, tagLabel } from '../utils/posts';
 
 interface Props {
   post: PostSummary;
+  /** The first cards are on screen at once; the rest load on scroll. */
+  eager?: boolean;
 }
 
-const base = import.meta.env.BASE_URL;
-const { post } = Astro.props;
-const dateLabel = formatDate(post.publishedAt);
-const readingLabel = `${post.readingTime} min read`;
+const { post, eager = false } = Astro.props;
+const image = imageInfo(post.heroImage);
 ---
 
-<article class="post-card glass-card flex flex-col p-6">
-  <a
-    class="post-card__overlay"
-    href={`${base}posts/${post.permalink}`}
-    aria-label={`Read ${post.title}`}
-  >
-    <span class="sr-only">Read post</span>
-  </a>
-  <a
-    class="medium-link"
-    href={post.sourceUrl}
-    target="_blank"
-    rel="noreferrer"
-    aria-label="View original on Medium"
-  >
-    <svg viewBox="0 0 1043.63 592.71" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
-      <path
-        d="M588.67 296.4c0 163.65-131.11 296.4-293.88 296.4S1 460.05 1 296.4 132.11 0 294.79 0s293.88 132.75 293.88 296.4Z"
-        fill="currentColor"
-      />
-      <path
-        d="M825.14 296.4c0 154.89-65.56 280.61-146.45 280.61s-146.45-125.72-146.45-280.61S597.8 15.79 678.69 15.79 825.14 141.51 825.14 296.4Z"
-        fill="currentColor"
-      />
-      <path
-        d="M1043.63 296.4c0 137.75-24.53 249.47-54.79 249.47-30.27 0-54.8-111.72-54.8-249.47s24.53-249.47 54.8-249.47 54.79 111.72 54.79 249.47Z"
-        fill="currentColor"
-      />
-    </svg>
-  </a>
-  <div>
-    {post.heroImage ? (
-      <img
-        src={post.heroImage}
-        alt={post.title}
-        loading="lazy"
-        decoding="async"
-        class="h-full w-full rounded-2xl object-cover max-h-60"
-      />
-    ) : (
-      <div class="flex h-full min-h-[240px] w-full items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-400/30 to-indigo-500/20">
-        <span class="text-sm uppercase tracking-[0.3em] text-white/70">Mister Funable</span>
-      </div>
-    )}
-  </div>
-  <div class="mt-4 space-y-3">
-    <div class="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.2em] text-lime-200/80">
-      <span>{dateLabel}</span>
-      <span class="text-slate-500">&bull;</span>
-      <span>{readingLabel}</span>
+<article class="post-card glass-card flex h-full flex-col p-6">
+  {image ? (
+    <img
+      src={image.resized[0].src}
+      alt=""
+      width={image.width}
+      height={image.height}
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+      class="h-60 w-full rounded-2xl object-cover"
+    />
+  ) : (
+    <div class="flex h-60 w-full items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-400/30 to-indigo-500/20">
+      <span class="text-sm uppercase tracking-[0.3em] text-white/70">Mister Funable</span>
     </div>
-    <h3 class="text-2xl font-semibold text-white">
-      <a
-        class="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-300"
-        href={`${base}posts/${post.permalink}`}
-      >
-        {post.title}
-      </a>
-    </h3>
-    <p class="text-base text-slate-300">
-      {post.description}
+  )}
+  <div class="mt-4 space-y-3">
+    <p class="flex flex-wrap items-center gap-x-3 text-xs uppercase tracking-[0.2em] text-lime-200/80">
+      <time datetime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
+      <span>{post.readingTime} min read</span>
     </p>
+    <h3 class="text-2xl font-semibold text-white">
+      <a class="post-card__link" href={postPath(post)} data-title>{post.title}</a>
+    </h3>
+    <p class="text-base text-slate-300" data-summary>{post.description}</p>
     {post.tags.length > 0 && (
-      <div class="flex flex-wrap gap-2 pt-1">
+      <ul class="flex flex-wrap gap-2 pt-1" aria-label="Tags">
         {post.tags.map((tag) => (
-          <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-xs text-slate-400">{tag}</span>
+          <li class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-xs text-slate-400" data-tag>{tagLabel(tag)}</li>
         ))}
-      </div>
+      </ul>
     )}
   </div>
 </article>

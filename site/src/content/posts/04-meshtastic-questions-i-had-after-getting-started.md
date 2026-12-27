@@ -1,10 +1,10 @@
 ---
 title: "Meshtastic Questions I Had After Getting Started"
-description: "Meshtastic Questions I Had After Getting Started After flashing my first Meshtastic device, I had about a hundred questions. Here are the ones I actually figured out, organized fro"
+description: "After flashing my first Meshtastic device, I had about a hundred questions. Here are the ones I actually figured out, organized from \"complete beginner\" to \"okay, now we're…"
 permalink: "meshtastic-questions-i-had-after-getting-started"
 order: 4
 publishedAt: "2025-11-14T18:19:05.000Z"
-readingTime: 6
+readingTime: 5
 heroImage: "/medium-backup-blog/medium-assets/04/img-01.png"
 sourceUrl: "https://medium.com/@mister.funable/meshtastic-questions-i-had-after-getting-started-b0a634a39bae"
 
@@ -12,7 +12,7 @@ tags: []
 ---
 <!-- Source: https://medium.com/@mister.funable/meshtastic-questions-i-had-after-getting-started-b0a634a39bae -->
 <!-- Published: 2025-11-14T18:19:05 -->
-# Meshtastic Questions I Had After Getting Started
+
 
 <!-- Image Source: https://miro.medium.com/1*ajeAjkTcA-PlmUn5P1fo3A.png | Local: /medium-backup-blog/medium-assets/04/img-01.png -->
 ![](/medium-backup-blog/medium-assets/04/img-01.png)

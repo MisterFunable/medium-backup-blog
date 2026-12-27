@@ -1,51 +1,60 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import SiteHeader from '../components/SiteHeader.astro';
 import PostCard from '../components/PostCard.astro';
-import { postsIndex } from '../data/posts';
+import { newestFirst } from '../utils/posts';
 
 const base = import.meta.env.BASE_URL;
-const allPosts = [...postsIndex].reverse();
 ---
 
 <Layout
   title="Mister Funable Field Notes — Creative playbooks"
   description="Hardware hacks, camera experiments, automation tinkering, and fandom logs from Mister Funable."
-  ogImage={allPosts[0]?.heroImage ?? `${base}medium-assets/04/img-01.png`}
+  ogImage={newestFirst[0]?.heroImage || undefined}
 >
-  <SiteHeader />
-  <main>
-    <section id="hero" class="border-b border-white/10 py-16 sm:py-20">
+  <main id="main-content">
+    <section class="border-b border-white/10 py-12 sm:py-16">
       <div class="mx-auto max-w-6xl px-4 lg:px-6">
-        <p class="text-sm font-semibold uppercase tracking-[0.5em] text-lime-200/80">
-          Mister Funable Field Notes
-        </p>
-        <h1 class="mt-4 max-w-3xl text-3xl font-semibold leading-tight text-white sm:text-4xl">
+        <h1 class="max-w-3xl text-3xl font-semibold leading-tight text-white sm:text-4xl">
           Notes on hardware, automation, and creative rabbit holes.
         </h1>
         <p class="mt-4 max-w-2xl text-lg text-slate-300">
           Quick captures before I forget how I solved a bug, dialed a camera profile, or figured out a new workflow.
         </p>
-        <a
-          class="mt-6 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-lime-300/90 to-emerald-400 px-6 py-3 text-sm font-semibold text-ink shadow-lg shadow-emerald-500/30"
-          href="#posts"
-        >
-          Browse posts
-        </a>
       </div>
     </section>
 
-    <section id="posts" class="mx-auto max-w-6xl space-y-8 px-4 py-16 lg:px-6">
-      <div class="flex items-end justify-between">
-        <h2 class="text-2xl font-semibold text-white">All Posts <span class="text-base font-normal text-slate-400">({allPosts.length})</span></h2>
+    <section id="posts" class="mx-auto max-w-6xl scroll-mt-16 px-4 py-12 lg:px-6">
+      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <h2 class="text-2xl font-semibold text-white">
+          All Posts <span class="text-base font-normal text-slate-400">({newestFirst.length})</span>
+        </h2>
+        {/* Shown by the script, since it does nothing without one. */}
+        <form id="search" role="search" action={base} class="w-full scroll-mt-24 md:max-w-sm" data-index={`${base}search.json`} hidden>
+          <label class="sr-only" for="q">Search posts</label>
+          <input
+            id="q"
+            name="q"
+            type="search"
+            placeholder="Search posts"
+            autocomplete="off"
+            maxlength="100"
+            class="h-12 w-full rounded-full border border-white/20 bg-ink-muted px-5 text-base text-white placeholder:text-slate-400"
+          />
+        </form>
       </div>
-      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {allPosts.map((post, index) => (
-          <div class={index === 0 ? 'md:col-span-2' : ''}>
-            <PostCard post={post} />
-          </div>
+      <p id="search-status" class="mt-4 min-h-6 text-sm text-slate-400" role="status"></p>
+      <ul id="post-list" class="mt-4 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {newestFirst.map((post, index) => (
+          <li class={index === 0 ? 'featured' : undefined} data-post={post.permalink}>
+            <PostCard post={post} eager={index < 2} />
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   </main>
 </Layout>
+
+<script>
+  import { startSearch } from '../scripts/search';
+  startSearch();
+</script>
